@@ -20,13 +20,15 @@
 <link rel="canonical" href="https://www.zionstreaming.com/live/">
 <link rel="stylesheet" href="/styles.css?v=1225c">
 <link rel="stylesheet" href="/updates.css?v=1225d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;display=swap">
+<link rel="stylesheet" href="/live.css?v=1225a">
 <noscript><style>.zm-count{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body class="zm-gold">
+<body class="zm-gold live-page">
 
 <div class="atmo atmo--1" aria-hidden="true"></div>
 <div class="atmo atmo--2" aria-hidden="true"></div>
@@ -60,13 +62,47 @@
 
 <main class="zm-page">
 
-<section class="mission live">
-  <div class="wrap">
+<section class="mission stage">
+  <div class="stage__backdrop" aria-hidden="true">
+    <img src="/images/mission-hero-wide.jpg" srcset="/images/mission-hero-wide-960.jpg 960w, /images/mission-hero-wide.jpg 1672w" sizes="(min-width: 1100px) 100vw, 1100px" width="1672" height="941" decoding="async" alt="">
+  </div>
+  <div class="mission__embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap stage__wrap">
     <p class="mission__eyebrow">Zion Media live</p>
-    <h1 class="mission__title live__title">Watch <span class="mission__gold">live</span></h1>
-    <div class="live__frame">
-      <iframe src="https://player.onestream.live/embed?token=a9eb7cc440bad4ec48a0c548c9a1bca2ca17f63f726b40b50134e4942a27a8aa&amp;type=sp" title="Zion Media live player" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <h1 class="mission__title stage__title">Watch <em>live</em></h1>
+
+    <div class="zm-broadcast theater">
+      <div class="zm-broadcast__core theater__inner">
+
+        <div class="marquee">
+          <p class="onair"><span class="onair__lamp" aria-hidden="true"></span>On air<span class="sr sr--idle">: not yet</span><span class="sr sr--live">: now</span></p>
+          <div class="marquee__when">
+            <h2 class="zm-label" data-zm="next-label">Next broadcast</h2>
+            <div data-zm="next-default">
+              <p class="zm-broadcast__date">Sunday, December 27</p>
+              <p class="zm-broadcast__time">7:00 PM Mountain</p>
+            </div>
+            <p class="zm-broadcast__custom" data-zm="next" hidden></p>
+          </div>
+          <div class="zm-count" data-zm="count" role="timer" aria-label="Time until the broadcast">
+            <div><span class="zm-count__n" data-zm="days">--</span><span class="zm-count__u">days</span></div>
+            <div><span class="zm-count__n" data-zm="hours">--</span><span class="zm-count__u">hours</span></div>
+            <div><span class="zm-count__n" data-zm="minutes">--</span><span class="zm-count__u">minutes</span></div>
+          </div>
+          <p class="marquee__now">Live now</p>
+          <a class="btn btn--ghost zm-broadcast__state marquee__state" data-zm="state" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener" hidden>Live now on Rumble</a>
+          <p class="marquee__foot"><span data-zm="live-line">Live here and on Rumble</span><a class="zm-broadcast__cal" data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a></p>
+        </div>
+
+        <div class="screen">
+          <div class="live__frame">
+            <iframe src="https://player.onestream.live/embed?token=a9eb7cc440bad4ec48a0c548c9a1bca2ca17f63f726b40b50134e4942a27a8aa&amp;type=sp" title="Zion Media live player" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </div>
     </div>
+
     <div class="live__fallback">
       <p class="live__ask">Player not loading?</p>
       <a class="btn mission__btn" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener">Watch on Rumble <span class="arrow"></span></a>
@@ -74,34 +110,26 @@
   </div>
 </section>
 
-<section class="zm-next" aria-label="Next broadcast">
+<section class="live-tiles" aria-label="More ways to follow">
   <div class="wrap">
     <div class="zm-orn" aria-hidden="true"><span></span></div>
-    <div class="zm-broadcast">
-      <div class="zm-broadcast__core">
-        <h2 class="zm-label" data-zm="next-label">Next broadcast</h2>
-        <div data-zm="next-default">
-          <p class="zm-broadcast__date">Sunday, December 27</p>
-          <p class="zm-broadcast__time">7:00 PM Mountain</p>
-        </div>
-        <p class="zm-broadcast__custom" data-zm="next" hidden></p>
-        <div class="zm-count" data-zm="count" role="timer" aria-label="Time until the broadcast">
-          <div><span class="zm-count__n" data-zm="days">--</span><span class="zm-count__u">days</span></div>
-          <div><span class="zm-count__n" data-zm="hours">--</span><span class="zm-count__u">hours</span></div>
-          <div><span class="zm-count__n" data-zm="minutes">--</span><span class="zm-count__u">minutes</span></div>
-        </div>
-        <a class="btn zm-broadcast__state" data-zm="state" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener" hidden>Live now on Rumble</a>
-        <p class="zm-broadcast__where" data-zm="live-line">Live here and on Rumble</p>
-        <a class="zm-broadcast__cal" data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a>
-      </div>
+    <div class="zm-tiles">
+      <a class="zm-tile" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener">
+        <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 4.5c0-1.2 1.3-1.9 2.3-1.3l11 7.5c.9.6.9 2 0 2.6l-11 7.5c-1 .7-2.3 0-2.3-1.2z"/><circle cx="11" cy="12" r="1.5"/></svg></span>
+        <span class="zm-tile__text"><span class="zm-tile__name">Rumble</span><span class="zm-tile__line">Watch and follow Zion Media</span></span>
+        <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="zm-tile" href="/updates/#signup">
+        <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.8 7.5l8.2 6 8.2-6"/></svg></span>
+        <span class="zm-tile__text"><span class="zm-tile__name">Get updates by email</span><span class="zm-tile__line">We write when there is news</span></span>
+        <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="zm-tile" href="/updates/#links">
+        <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <span class="zm-tile__text"><span class="zm-tile__name">Where to find us</span><span class="zm-tile__line">Social pages and podcasts</span></span>
+        <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+      </a>
     </div>
-  </div>
-</section>
-
-<section class="section section--bordered">
-  <div class="wrap live__more">
-    <a class="btn btn--ghost mission__btn" href="/updates/#signup">Get updates by email</a>
-    <a class="btn btn--ghost mission__btn" href="/updates/#links">Where to find us</a>
   </div>
 </section>
 
@@ -167,7 +195,7 @@
   </div>
 </footer>
 
-<script src="/updates.js?v=1225c" defer></script>
+<script src="/updates.js?v=1225e" defer></script>
 <script src="/channel-notice.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
