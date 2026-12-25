@@ -29,6 +29,15 @@ Static HTML, CSS, and SVG. No frameworks, no build step. Hosted on Vercel, with 
 
 Any text edit can be done directly on GitHub by clicking the pencil icon on the file. Vercel auto-deploys within 60 seconds of every commit.
 
+## Channel updates (added 2026-12-24)
+
+YouTube removed the Zion Media channel on December 24, 2026.
+
+- `updates/index.html` is the status page: the headline, where to watch, the next broadcast, a timeline and the sign-up. `updates.js` and `updates.css` run it.
+- The words on it come from the Zion Gathering database. The team posts them at theziongathering.com/updates-admin, and the page picks them up within a few minutes. Do not edit the timeline in the HTML: those lines only show if the database cannot be reached.
+- `channel-notice.js` puts the notice band on every page and sends the old channel links to `/updates/`. When the channel is back, delete its script tag from each page.
+- The home page section "Channel update" replaced "Latest dispatch". The old block is in the git history.
+
 ## Brand
 
 - **Display type:** Fraunces (Google Fonts)
