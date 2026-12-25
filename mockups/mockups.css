@@ -105,7 +105,7 @@
 .hm-work__media { display: block; overflow: hidden; background: #08080a; }
 .hm-work__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .hm-work__media--astra img { object-position: 27% 62%; }
-.hm-work__media--crowd img { object-position: 30% 62%; }
+.hm-work__media--crowd img { object-position: 46% 56%; }
 .hm-work__body { display: block; min-width: 0; }
 .hm-work__name { display: block; font-size: 22px; font-weight: 800; line-height: 1.25; }
 .hm-work__line { display: block; margin-top: 6px; font-size: 18px; line-height: 1.5; color: var(--text-soft); }
@@ -172,7 +172,7 @@
   padding: 140px 0 clamp(72px, 8vw, 112px);
 }
 .a-hero__art { position: absolute; inset: 0; z-index: -2; }
-.a-hero__art img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 22%; }
+.a-hero__art img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 30%; }
 .a-hero::after {
   content: '';
   position: absolute;
@@ -347,7 +347,7 @@
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url('/images/mission-hero.jpg') 50% 86% / cover no-repeat;
+  background: url('/images/mission-hero-wide.jpg') 50% 78% / cover no-repeat;
   opacity: 0.5;
 }
 .a-cta::after {
@@ -383,7 +383,7 @@
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url('/images/mission-hero.jpg') 60% 24% / cover no-repeat;
+  background: url('/images/mission-hero-wide.jpg') 62% 30% / cover no-repeat;
   opacity: 0.6;
 }
 .b-hero::after {
@@ -394,6 +394,21 @@
   background:
     linear-gradient(180deg, rgba(6, 5, 4, 0.35) 0%, rgba(6, 5, 4, 0.2) 40%, #060504 100%),
     linear-gradient(90deg, #060504 0%, rgba(6, 5, 4, 0.86) 36%, rgba(6, 5, 4, 0.34) 100%);
+}
+@media (max-width: 999px) {
+  .b-hero::before { background-size: auto 640px; background-position: 60% 0; opacity: 0.8; }
+  .b-hero::after { background: linear-gradient(180deg, rgba(6, 5, 4, 0.5) 0, rgba(6, 5, 4, 0.58) 320px, #060504 640px); }
+  .b-hero__title { text-shadow: 0 3px 30px rgba(6, 5, 4, 0.85); }
+  .b-hero__lede { text-shadow: 0 1px 16px rgba(6, 5, 4, 0.95); }
+}
+@media (min-width: 1000px) {
+  .b-hero::before { opacity: 0.95; background-position: 62% 46%; }
+  .b-hero::after {
+    background:
+      linear-gradient(180deg, rgba(6, 5, 4, 0.3) 0%, rgba(6, 5, 4, 0) 34%, rgba(6, 5, 4, 0.2) 70%, #060504 100%),
+      linear-gradient(90deg, rgba(6, 5, 4, 0.92) 0%, rgba(6, 5, 4, 0.72) 30%, rgba(6, 5, 4, 0.18) 58%, rgba(6, 5, 4, 0.1) 100%);
+  }
+  .b-hero__lede { text-shadow: 0 1px 16px rgba(6, 5, 4, 0.95); }
 }
 .b-hero__grid { display: grid; gap: clamp(36px, 5vw, 72px); align-items: center; }
 @media (min-width: 1000px) { .b-hero__grid { grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); } }
@@ -677,8 +692,8 @@
   border: 1px solid rgba(226, 181, 90, 0.5);
   pointer-events: none;
 }
-.c-hero__frame img { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 30% 50%; }
-@media (min-width: 960px) { .c-hero__frame img { aspect-ratio: 4 / 5; object-position: 24% 50%; } }
+.c-hero__frame img { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 34% 50%; }
+@media (min-width: 960px) { .c-hero__frame img { aspect-ratio: 4 / 5; object-position: 32% 50%; } }
 @media (max-width: 959px) { .c-hero__frame::after { inset: 10px 0 -10px 10px; } .c-hero__frame { margin-right: 10px; } }
 .c-hero__figure figcaption {
   margin-top: 30px;
