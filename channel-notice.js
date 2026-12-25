@@ -18,7 +18,7 @@
   if (onHub || document.querySelector('.zm-notice')) return;
   var css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = '/updates.css';
+  css.href = '/updates.css?v=1225c';
   document.head.appendChild(css);
 
   var band = document.createElement('div');
