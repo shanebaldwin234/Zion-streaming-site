@@ -18,6 +18,7 @@
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="Zion Streaming is a pro–Latter-day Saint media studio dedicated to bold truth, sacred history, prophecy, and the gathering of Israel. Podcasts, music, and live gatherings from Zion Media.">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/updates.css">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
@@ -42,6 +43,7 @@
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
+        <a href="/updates/">Updates</a>
         <a href="/about/">About</a>
         <a href="/vault/">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
@@ -76,7 +78,7 @@
       <div class="hero__meta">
         <div class="stat">
           <div class="stat__num">19K<span style="font-size:0.6em;opacity:0.6">+</span></div>
-          <div class="stat__label">Subscribers on YouTube</div>
+          <div class="stat__label">Subscribers</div>
         </div>
         <div class="stat">
           <div class="stat__num">5M<span style="font-size:0.6em;opacity:0.6">+</span></div>
@@ -97,8 +99,8 @@
       <a href="https://www.theziongathering.com/g/sons-of-levi-bear-lake-2026" class="btn" data-ng="link">
         Join the Gathering <span class="arrow"></span>
       </a>
-      <a href="https://www.youtube.com/@ZionMedia_" class="btn btn--ghost">
-        Watch on YouTube <span class="arrow"></span>
+      <a href="/updates/" class="btn btn--ghost">
+        Channel updates <span class="arrow"></span>
       </a>
     </div>
 
@@ -109,37 +111,30 @@
 <section class="section">
   <div class="wrap">
 
+    <!-- While the YouTube channel is offline (removed 2026-12-24) this section carries the channel
+         status in place of "Latest dispatch", whose video and thumbnail no longer load. The old
+         block is in git history: restore it from the commit before this one. -->
     <div class="section-head">
       <div class="section-head__num">§ 01</div>
-      <h2 class="section-head__title">Latest dispatch.</h2>
-      <div class="section-head__meta">Updated weekly</div>
+      <h2 class="section-head__title">Channel update.</h2>
+      <div class="section-head__meta">Posted as it happens</div>
     </div>
 
-    <div class="featured">
-      <div class="featured__visual" data-video-id="gQXj96jxQxc" role="button" tabindex="0" aria-label="Play episode: The Book of Jonah Unsealed">
-        <img src="https://img.youtube.com/vi/gQXj96jxQxc/maxresdefault.jpg" alt="The Book of Jonah Unsealed episode thumbnail">
-        <div class="play">
-          <span class="play__btn" aria-hidden="true"></span>
-        </div>
-        <span class="badge">New</span>
-      </div>
-
-      <div class="featured__meta">
-        <div class="featured__category">The Book of Jonah Unsealed</div>
-        <h3 class="featured__title">Nineveh repented. King Noah's court didn't.</h3>
-        <p class="featured__desc">
-          Most people treat Jonah as a fish story, but Jesus read it as a prophecy. We walk all four chapters through three lenses at once — the history, the type of Christ, and the pattern of the Servant — then set Jonah beside Abinadi. Both were sent back a second time to a wicked court and both preached the Suffering Servant of Isaiah 53, but pagan Nineveh repented while King Noah's covenant court did not.
+    <div class="zm-home">
+      <div>
+        <h3 class="zm-home__headline" data-zm="headline">The Zion Media YouTube channel is offline</h3>
+        <p class="zm-p" data-zm="summary">
+          YouTube removed the Zion Media channel on the evening of December 24. We are asking YouTube to review that decision. We post what we know, and where to watch next, on the updates page.
         </p>
-        <div class="featured__row">
-          <span>Watch</span>
-          <span class="dot"></span>
-          <span>1 hr 10 min</span>
-          <span class="dot"></span>
-          <span>Wednesday Devotional</span>
+        <div class="zm-home__actions">
+          <a href="/updates/" class="btn">Read the updates <span class="arrow"></span></a>
+          <a href="/updates/#zm-form-card" class="btn btn--ghost">Get updates by email <span class="arrow"></span></a>
         </div>
-        <div>
-          <a href="https://www.youtube.com/@ZionMedia_" class="link-arrow">View all episodes</a>
-        </div>
+      </div>
+      <div class="zm-card">
+        <span class="zm-label">Still here</span>
+        <p class="zm-p">Gatherings and registration are not affected.</p>
+        <p class="zm-p"><a href="https://www.theziongathering.com">See the gatherings</a></p>
       </div>
     </div>
 
@@ -500,5 +495,7 @@
 </script>
 
 <script src="/next-gathering.js" defer></script>
+<script src="/updates.js" defer></script>
+<script src="/channel-notice.js" defer></script>
 </body>
 </html>
