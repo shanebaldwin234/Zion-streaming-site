@@ -448,6 +448,10 @@
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 84%, transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 84%, transparent 100%);
 }
+@media (max-width: 899px) {
+  .mission__art { margin-top: -22px; }
+  .mission__art img { aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 50%; }
+}
 .mission__embers {
   position: absolute;
   inset: 0;
