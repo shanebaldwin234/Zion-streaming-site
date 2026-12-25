@@ -29,7 +29,7 @@
     if (isNaN(d.getTime())) return '';
     var day = d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
     var time = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
-    return esc(day) + '<br>' + esc(time);
+    return esc(day) + ' &middot; ' + esc(time);
   }
 
   function rpc(name, body) {
@@ -42,6 +42,112 @@
     });
   }
 
+  // ------------------------------------------------------------- where to find us
+  var RUMBLE = 'https://rumble.com/user/zionmedia';
+
+  // One line per place. Add the address and remove the slashes to switch a place on.
+  var PLACES = [
+    { icon: 'rumble', name: 'Rumble', url: RUMBLE, line: 'Live Sunday, December 27. Our video library is moving here.', featured: true },
+    { icon: 'x', name: 'X', url: 'https://x.com/zionstreaming', line: 'Announcements and clips' },
+    { icon: 'instagram', name: 'Instagram', url: 'https://www.instagram.com/zionstreaming/', line: 'Clips and photos' },
+    { icon: 'tiktok', name: 'TikTok', url: 'https://www.tiktok.com/@zionstreaming', line: 'Short clips' },
+    { icon: 'spotify', name: 'Spotify', url: 'https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j', line: 'Listen to the podcast' },
+    { icon: 'apple', name: 'Apple Podcasts', url: 'https://podcasts.apple.com/us/podcast/zion-media/id1817265894', line: 'Listen to the podcast' },
+    // { icon: 'facebook', name: 'Facebook', url: '', line: '' },
+    // { icon: 'twitch', name: 'Twitch', url: '', line: '' },
+    // { icon: 'kick', name: 'Kick', url: '', line: '' },
+    // { icon: 'discord', name: 'Discord', url: '', line: '' },
+    // { icon: 'patreon', name: 'Patreon', url: '', line: '' },
+    // { icon: 'youtube', name: 'YouTube', url: '', line: '' },
+  ];
+
+  // Single-colour glyphs, drawn on a 24 by 24 grid. A place without one gets the play mark.
+  var GLYPHS = {
+    play: '<circle cx="12" cy="12" r="9.5"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/>',
+    rumble: '<path d="M6 4.5c0-1.2 1.3-1.9 2.3-1.300l11 7.500c.9.600.9 2 0 2.600l-11 7.500c-1 .700-2.3 0-2.3-1.200z"/><circle cx="11" cy="12" r="1.500"/>',
+    x: '<path d="M4 4l16 16M20 4L4 20"/>',
+    instagram: '<rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>',
+    tiktok: '<path d="M14 3v12a4.500 4.500 0 1 1-4.500-4.500M14 3c.400 3 2.500 5 5.500 5.300"/>',
+    spotify: '<circle cx="12" cy="12" r="9.500"/><path d="M7 9.500c3.500-1 7-.600 10 1M7.500 13c2.800-.700 5.700-.400 8 .900M8 16.200c2.200-.500 4.300-.300 6.200.700"/>',
+    apple: '<circle cx="12" cy="10" r="2.500"/><path d="M11 15h2l-.500 6h-1zM7.500 15a6.500 6.500 0 1 1 9 0M6 18.500a10 10 0 1 1 12 0"/>'
+  };
+
+  function host(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
+
+  // Links the team posts win over the ones above for the same site; new sites are added.
+  function drawPlaces(watch) {
+    var box = q('tiles');
+    if (!box) return;
+    var list = PLACES.map(function (p) {
+      var own = watch.filter(function (w) { return host(w.url) === host(p.url); })[0];
+      return { icon: p.icon, name: p.name, line: p.line, featured: p.featured, url: own ? own.url : p.url };
+    });
+    var extra = watch.filter(function (w) {
+      return !PLACES.some(function (p) { return host(p.url) === host(w.url); });
+    }).map(function (w) { return { icon: 'play', name: w.label, line: 'Watch here', url: w.url }; });
+    list.splice.apply(list, [1, 0].concat(extra));
+    box.innerHTML = list.map(function (p) {
+      return '<a class="zm-tile' + (p.featured ? ' zm-tile--featured' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener">' +
+        '<span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">' + (GLYPHS[p.icon] || GLYPHS.play) + '</svg></span>' +
+        '<span class="zm-tile__text"><span class="zm-tile__name">' + esc(p.name) + '</span><span class="zm-tile__line">' + esc(p.line) + '</span></span>' +
+        '<span class="zm-tile__arrow" aria-hidden="true">&rarr;</span></a>';
+    }).join('');
+  }
+
+  // ------------------------------------------------------------- next broadcast
+  var START = Date.parse('2026-12-28T02:00:00Z'); // Sunday December 27, 7:00 PM Mountain
+  var LIVE_MS = 2 * 60 * 60 * 1000;
+  var customNext = '';
+
+  function show(name, on) { var el = q(name); if (el) el.hidden = !on; }
+  function set(name, text) { var el = q(name); if (el && el.textContent !== String(text)) el.textContent = text; }
+
+  function tick() {
+    if (!q('count')) return;
+    var left = START - Date.now();
+    var started = left <= 0;
+    // Words the team posted replace the built-in date and countdown, unless they name the same time.
+    var custom = !!customNext && !(/dec(ember|\.)?\s*27/i.test(customNext) && /\b7(:00)?\s*p/i.test(customNext));
+    set('next', customNext);
+    show('next', custom);
+    show('next-default', !custom);
+    show('count', !custom && !started);
+    show('live-line', !custom && !started);
+    show('ics', !custom && !started);
+    show('state', !custom && started);
+    set('next-label', !custom && started ? 'Broadcast' : 'Next broadcast');
+    set('state', left > -LIVE_MS ? 'Live now on Rumble' : 'Watch the replay on Rumble');
+    if (started) return;
+    var mins = Math.ceil(left / 60000);
+    set('days', Math.floor(mins / 1440));
+    set('hours', Math.floor(mins % 1440 / 60));
+    set('minutes', mins % 60);
+  }
+
+  var lastWatch = '';
+  function useWatch(watch) {
+    var key = JSON.stringify(watch);
+    if (key === lastWatch) return;
+    lastWatch = key;
+    drawPlaces(watch);
+    var rumble = watch.filter(function (w) { return host(w.url) === 'rumble.com'; })[0];
+    var main = rumble || watch[0];
+    var btn = q('primary');
+    if (btn) {
+      btn.setAttribute('href', main ? main.url : RUMBLE);
+      set('primary-label', !main || rumble ? 'Watch on Rumble' : /^watch\b/i.test(main.label) ? main.label : 'Watch on ' + main.label);
+    }
+    var state = q('state');
+    if (state) state.setAttribute('href', rumble ? rumble.url : RUMBLE);
+  }
+
+  useWatch([]);
+  if (q('count')) {
+    tick();
+    setInterval(tick, 15000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
+  }
+
   // ------------------------------------------------------------- the feed
   function render(d) {
     var s = d.status || {};
@@ -51,26 +157,17 @@
       (el = q('summary')) && (el.textContent = s.summary || '', el.hidden = !s.summary);
     }
 
-    var watch = (s.watch || []).filter(function (w) { return w && w.label && safeUrl(w.url); });
-    if ((el = q('watch'))) {
-      el.innerHTML = watch.map(function (w) {
-        return '<a class="btn" href="' + esc(safeUrl(w.url)) + '" target="_blank" rel="noopener">' + esc(w.label) + ' <span class="arrow"></span></a>';
-      }).join('');
-      el.hidden = !watch.length;
-      (el = q('watch-empty')) && (el.hidden = !!watch.length);
-    }
-    if ((el = q('next-wrap'))) {
-      el.hidden = !s.next_broadcast;
-      (el = q('next')) && (el.textContent = s.next_broadcast || '');
-    }
+    useWatch((s.watch || []).filter(function (w) { return w && w.label && safeUrl(w.url); }));
+    customNext = String(s.next_broadcast || '').trim();
+    tick();
 
     if ((el = q('timeline')) && d.updates && d.updates.length) {
       el.innerHTML = d.updates.map(function (u) {
         var link = u.link_label && safeUrl(u.link_url)
           ? '<a class="btn btn--ghost" href="' + esc(safeUrl(u.link_url)) + '" target="_blank" rel="noopener">' + esc(u.link_label) + ' <span class="arrow"></span></a>' : '';
         return '<li class="zm-entry">' +
-          '<div class="zm-entry__when">' + when(u.at) + (u.pinned ? '<br><span class="zm-entry__pin">Pinned</span>' : '') + '</div>' +
-          '<div><h3 class="zm-entry__title">' + esc(u.title) + '</h3><div class="zm-entry__body">' + paras(u.body) + '</div>' + link + '</div>' +
+          '<div class="zm-entry__when">' + when(u.at) + (u.pinned ? '<span class="zm-entry__pin">Pinned</span>' : '') + '</div>' +
+          '<h3 class="zm-entry__title">' + esc(u.title) + '</h3><div class="zm-entry__body">' + paras(u.body) + '</div>' + link +
           '</li>';
       }).join('');
     }
@@ -93,17 +190,15 @@
     }
   }
 
-  // ------------------------------------------------------------- share
+  // ------------------------------------------------------------- copy link
   var share = q('share');
   if (share) {
+    share.hidden = false;
     share.addEventListener('click', function () {
       var url = 'https://www.zionstreaming.com/updates/';
-      var data = { title: 'Zion Media updates', text: 'Where Zion Media is posting news and where to watch.', url: url };
-      if (navigator.share) { navigator.share(data).catch(function () {}); return; }
-      var was = share.textContent;
       (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () {
-        share.textContent = 'Link copied';
-        setTimeout(function () { share.textContent = was; }, 2200);
+        set('share-status', 'Link copied. You can paste it into a message.');
+        setTimeout(function () { set('share-status', ''); }, 4000);
       }).catch(function () { window.prompt('Copy this link:', url); });
     });
   }
@@ -155,7 +250,8 @@
       var s = { email: email.toLowerCase(), texts: !!(texts.checked && tel) };
       try { localStorage.setItem(SAVED, JSON.stringify(s)); } catch (err) {}
       showDone(s);
-      done.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      done.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     }).catch(function () {
       btn.disabled = false; btn.textContent = LABEL;
       say('We could not reach the list just now. Check your connection and try again.');

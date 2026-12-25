@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.zionstreaming.com/updates/">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/updates.css">
+<noscript><style>.zm-count{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
@@ -57,51 +58,152 @@
   </div>
 </header>
 
-<main>
+<main class="zm-page">
 
-<section class="pagehead">
-  <div class="pagehead__inner">
-    <div class="pagehead__crumbs"><a href="/">Zion Streaming</a> · Updates</div>
-    <div class="pagehead__grid">
+<section class="updates-hero">
+  <div class="wrap updates-hero__grid">
+
+    <div class="updates-hero__copy">
+      <p class="zm-eyebrow">Zion Media updates</p>
       <h1 class="zm-status__headline" data-zm="headline">The Zion Media YouTube channel is offline</h1>
       <p class="zm-status__summary" data-zm="summary">
         YouTube removed the Zion Media channel on the evening of December 24. We are asking YouTube to review that decision. This page is where we will post what we know and where to watch next.
       </p>
+      <div class="updates-hero__actions">
+        <a href="https://rumble.com/user/zionmedia" class="btn" data-zm="primary" target="_blank" rel="noopener"><span data-zm="primary-label">Watch on Rumble</span> <span class="arrow"></span></a>
+        <a href="#signup" class="btn btn--ghost">Get updates by email</a>
+      </div>
+    </div>
+
+    <aside class="updates-hero__side" aria-label="Next broadcast">
+      <div class="updates-hero__art" aria-hidden="true">
+        <svg viewBox="0 0 600 600" fill="none" stroke="currentColor" stroke-width="1.5" focusable="false">
+          <circle cx="300" cy="300" r="90" opacity=".9"/>
+          <circle cx="300" cy="300" r="150" opacity=".7"/>
+          <circle cx="300" cy="300" r="212" opacity=".5"/>
+          <circle cx="300" cy="300" r="276" opacity=".3"/>
+        </svg>
+      </div>
+      <div class="zm-broadcast">
+        <div class="zm-broadcast__core">
+          <h2 class="zm-label" data-zm="next-label">Next broadcast</h2>
+          <div data-zm="next-default">
+            <p class="zm-broadcast__date">Sunday, December 27</p>
+            <p class="zm-broadcast__time">7:00 PM Mountain</p>
+          </div>
+          <p class="zm-broadcast__custom" data-zm="next" hidden></p>
+          <div class="zm-count" data-zm="count" role="timer" aria-label="Time until the broadcast">
+            <div><span class="zm-count__n" data-zm="days">--</span><span class="zm-count__u">days</span></div>
+            <div><span class="zm-count__n" data-zm="hours">--</span><span class="zm-count__u">hours</span></div>
+            <div><span class="zm-count__n" data-zm="minutes">--</span><span class="zm-count__u">minutes</span></div>
+          </div>
+          <a class="btn zm-broadcast__state" data-zm="state" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener" hidden>Live now on Rumble</a>
+          <p class="zm-broadcast__where" data-zm="live-line">Live on Rumble</p>
+          <a class="zm-broadcast__cal" data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<section class="section section--bordered zm-anchor" id="links">
+  <div class="wrap">
+    <h2 class="zm-h2">Where to find us</h2>
+    <div class="zm-tiles" data-zm="tiles">
+        <a class="zm-tile zm-tile--featured" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">Rumble</span><span class="zm-tile__line">Live Sunday, December 27. Our video library is moving here.</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="zm-tile" href="https://x.com/zionstreaming" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">X</span><span class="zm-tile__line">Announcements and clips</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="zm-tile" href="https://www.instagram.com/zionstreaming/" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">Instagram</span><span class="zm-tile__line">Clips and photos</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="zm-tile" href="https://www.tiktok.com/@zionstreaming" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">TikTok</span><span class="zm-tile__line">Short clips</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="zm-tile" href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">Spotify</span><span class="zm-tile__line">Listen to the podcast</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="zm-tile" href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894" target="_blank" rel="noopener">
+          <span class="zm-tile__glyph" aria-hidden="true"></span>
+          <span class="zm-tile__text"><span class="zm-tile__name">Apple Podcasts</span><span class="zm-tile__line">Listen to the podcast</span></span>
+          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+    </div>
+    <p class="zm-fine">Gatherings and registration are not affected. <a href="https://www.theziongathering.com">See the gatherings</a>.</p>
+  </div>
+</section>
+
+<section class="section section--bordered">
+  <div class="wrap zm-split">
+    <div>
+      <h2 class="zm-h2">Latest</h2>
+      <p class="zm-fine" data-zm="checked" aria-live="polite">This page checks for news by itself every few minutes.</p>
+    </div>
+    <ol class="zm-timeline" data-zm="timeline">
+      <li class="zm-entry">
+        <div class="zm-entry__when">Thursday, December 24</div>
+        <h3 class="zm-entry__title">YouTube removed the Zion Media channel</h3>
+        <div class="zm-entry__body">
+          <p>On the evening of December 24, YouTube removed the Zion Media channel. We are reading the notice and preparing a request for review.</p>
+          <p>Gatherings and registration are not affected.</p>
+          <p>Sign up on this page and we will let you know when there is news.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--bordered">
+  <div class="wrap zm-split">
+    <div>
+      <h2 class="zm-h2">Questions</h2>
+    </div>
+    <div class="zm-faq">
+        <details class="zm-qa">
+          <summary>What happened?</summary>
+          <p>YouTube removed the Zion Media channel on the evening of December 24, 2026. We are asking YouTube to review that decision. We will post here as soon as we hear back.</p>
+        </details>
+        <details class="zm-qa">
+          <summary>Are the videos gone?</summary>
+          <p>No. We keep our own recordings. We are moving the library to Rumble and to this site. That will take some time, and we will post here as each part is ready.</p>
+        </details>
+        <details class="zm-qa">
+          <summary>Where do I watch now?</summary>
+          <p>Live on Rumble on Sunday, December 27 at 7:00 PM Mountain. Every other place we publish is linked on this page.</p>
+        </details>
+        <details class="zm-qa">
+          <summary>How can I help?</summary>
+          <p>Follow us on Rumble, sign up for email updates on this page, and share this page with someone who watches.</p>
+        </details>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="zm-grid">
-
-      <div class="zm-card">
-        <h2>Where to watch</h2>
-        <div class="zm-watch" data-zm="watch" hidden></div>
-        <p class="zm-p" data-zm="watch-empty">
-          We are setting up where to watch next. The links will be posted here as soon as they are ready.
-        </p>
-        <div class="zm-next" data-zm="next-wrap" hidden>
-          <span class="zm-label">Next broadcast</span>
-          <div class="zm-next__value" data-zm="next"></div>
-        </div>
-        <div class="zm-next">
-          <span class="zm-label">Still here</span>
-          <p class="zm-p">
-            Gatherings and registration are not affected.
-            <a href="https://www.theziongathering.com">See the gatherings</a>.
-            You can also find Zion Media on
-            <a href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894">Apple Podcasts</a> and
-            <a href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j">Spotify</a>.
-          </p>
-        </div>
-      </div>
-
-      <div>
+<section class="section section--bordered zm-anchor" id="signup">
+  <div class="wrap zm-split">
+    <div>
+      <h2 class="zm-h2">Get updates by email</h2>
+      <p class="zm-p">Leave your email and we will write when there is news, wherever we are streaming.</p>
+      <button type="button" class="btn btn--ghost zm-copy" data-zm="share" hidden>Copy link to this page</button>
+      <p class="zm-p zm-copy__status" data-zm="share-status" role="status"></p>
+    </div>
+    <div class="zm-signup">
         <div class="zm-card" id="zm-form-card">
-          <h2>Get updates</h2>
-          <p class="zm-p">Leave your email and we will write when there is news, wherever we are streaming.</p>
-          <form id="zm-form" class="zm-form" autocomplete="on" novalidate>
+          <noscript><p class="zm-msg">Signing up here needs JavaScript. Write to <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a> and we will add you by hand.</p></noscript>
+          <form id="zm-form" class="zm-form" method="post" autocomplete="on" novalidate>
             <div class="zm-trap" aria-hidden="true">
               <label>Leave this empty<input type="text" id="zm-website" name="website" value="" tabindex="-1" autocomplete="off"></label>
             </div>
@@ -140,40 +242,7 @@
           <p class="zm-p" id="zm-done-texts" hidden>Texts will start once our number is approved.</p>
           <button type="button" class="zm-link-btn" id="zm-not-me">Sign up with a different email</button>
         </div>
-      </div>
-
     </div>
-  </div>
-</section>
-
-<section class="section section--bordered">
-  <div class="wrap">
-
-    <div class="section-head">
-      <div class="section-head__num">Timeline</div>
-      <h2 class="section-head__title">What we know.</h2>
-      <div class="section-head__meta">Newest first</div>
-    </div>
-
-    <ol class="zm-timeline" data-zm="timeline">
-      <li class="zm-entry">
-        <div class="zm-entry__when">Thursday, December 24</div>
-        <div>
-          <h3 class="zm-entry__title">YouTube removed the Zion Media channel</h3>
-          <div class="zm-entry__body">
-            <p>On the evening of December 24, YouTube removed the Zion Media channel. We are reading the notice and preparing a request for review.</p>
-            <p>Gatherings and registration are not affected.</p>
-            <p>Sign up on this page and we will let you know when there is news.</p>
-          </div>
-        </div>
-      </li>
-    </ol>
-
-    <div class="zm-foot">
-      <p class="zm-fine" data-zm="checked" aria-live="polite">This page checks for news by itself every few minutes.</p>
-      <button type="button" class="btn btn--ghost" data-zm="share">Share this page</button>
-    </div>
-
   </div>
 </section>
 

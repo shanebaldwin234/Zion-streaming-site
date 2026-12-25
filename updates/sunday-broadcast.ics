@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zion Streaming//Updates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zion-media-live-20261228T020000Z@zionstreaming.com
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T020000Z
+DTEND:20261228T030000Z
+SUMMARY:Zion Media live broadcast
+DESCRIPTION:Live on Rumble: https://rumble.com/user/zionmedia
+LOCATION:https://rumble.com/user/zionmedia
+URL:https://rumble.com/user/zionmedia
+END:VEVENT
+END:VCALENDAR
