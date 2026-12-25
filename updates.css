@@ -306,6 +306,170 @@
   min-height: 48px;
 }
 
+/* ============================================================
+   GOLD EDITION: Carissa's "The mission does not stop" design.
+   Scoped to body.zm-gold (the /updates/ page) so the rest of
+   the site keeps its own colors.
+   ============================================================ */
+.zm-gold {
+  --bg: #060504;
+  --bg-soft: #0b0907;
+  --bg-card: #110e09;
+  --bg-elevated: #19140d;
+  --text-soft: #e6e0d2;
+  --text-mute: #a89e8a;
+  --border: #241c10;
+  --border-soft: #17120b;
+  --border-bright: #3d3019;
+  --blue: #e2b55a;
+  --blue-bright: #f3d892;
+  --purple: #c9973c;
+  --purple-bright: #f0cf82;
+  --gold-hi: #fbe9b4;
+  --gold-lo: #b9873a;
+  --grad: linear-gradient(135deg, var(--gold-hi) 0%, var(--blue) 48%, var(--gold-lo) 100%);
+  --grad-soft: linear-gradient(135deg, rgba(226, 181, 90, 0.18) 0%, rgba(185, 135, 58, 0.14) 100%);
+  --grad-glow: radial-gradient(circle at 50% 50%, rgba(226, 181, 90, 0.32) 0%, rgba(185, 135, 58, 0.14) 40%, transparent 75%);
+  --rule: 1px solid var(--border);
+  --rule-soft: 1px solid var(--border-soft);
+  --rule-bright: 1px solid var(--border-bright);
+  background: var(--bg);
+}
+.zm-gold .atmo { display: none; }
+.zm-gold .masthead {
+  border-bottom: 2px solid var(--blue);
+  border-image: linear-gradient(90deg, transparent, var(--gold-lo) 18%, var(--gold-hi) 50%, var(--gold-lo) 82%, transparent) 1;
+}
+.zm-gold .btn:hover { box-shadow: 0 12px 36px rgba(226, 181, 90, 0.36); }
+.zm-gold .btn--ghost { border-color: rgba(226, 181, 90, 0.6); }
+.zm-gold .btn--ghost:hover { box-shadow: 0 0 0 1px var(--blue), 0 12px 36px rgba(226, 181, 90, 0.16); }
+
+.mission {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(30px, 4.5vw, 60px) 0 clamp(34px, 4.5vw, 60px);
+}
+.mission::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse 78% 46% at 50% 22%, rgba(226, 181, 90, 0.2) 0%, rgba(185, 135, 58, 0.06) 48%, transparent 74%);
+}
+.mission__eyebrow {
+  margin: 0 0 14px;
+  padding-left: 0.3em;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: clamp(0.2em, 1.2vw, 0.42em);
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.mission__title {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  text-align: center;
+  font-family: var(--display);
+  font-size: clamp(2.3rem, 10.2vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  text-shadow: 0 2px 30px rgba(6, 5, 4, 0.7);
+}
+.mission__title span { display: block; }
+.mission__gold {
+  font-size: 0.8em;
+  padding-bottom: 0.08em;
+  background: linear-gradient(180deg, var(--gold-hi) 0%, var(--blue) 55%, var(--gold-lo) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+.mission__art {
+  position: relative;
+  z-index: 1;
+  margin: clamp(-30px, -2vw, -8px) calc(-1 * var(--gutter)) 0;
+}
+.mission__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 84%, transparent 100%);
+}
+.mission__lower { position: relative; z-index: 2; margin-top: clamp(-18px, -1.5vw, -6px); }
+.mission__copy p {
+  margin: 0 0 12px;
+  font-size: clamp(18px, 1.45vw, 21px);
+  line-height: 1.55;
+  color: var(--text);
+  text-wrap: pretty;
+}
+.mission__copy .mission__strong {
+  margin: 16px 0 0;
+  font-size: clamp(21px, 1.9vw, 26px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+.mission__actions { display: grid; gap: 14px; margin-top: 26px; }
+.mission__btn {
+  justify-content: center;
+  min-height: 66px;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: 800;
+}
+.mission__btn:not(.btn--ghost) {
+  background: linear-gradient(100deg, var(--gold-lo) 0%, var(--gold-hi) 26%, var(--blue) 54%, var(--gold-hi) 78%, var(--gold-lo) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 0 0 1px rgba(251, 233, 180, 0.7), 0 10px 40px rgba(226, 181, 90, 0.28);
+}
+.mission__btn.btn--ghost { border: 2px solid rgba(226, 181, 90, 0.75); background: rgba(6, 5, 4, 0.6); }
+@media (min-width: 900px) {
+  .mission__art { margin-inline: auto; max-width: 1180px; }
+  .mission__art img {
+    height: clamp(240px, 36vh, 400px);
+    object-fit: cover;
+    object-position: 50% 22%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%);
+    mask-composite: intersect;
+  }
+  .mission__lower {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 72px);
+    align-items: center;
+    max-width: 1040px;
+    margin-inline: auto;
+  }
+  .mission__actions { margin-top: 0; }
+  .mission__lower { margin-top: 8px; }
+}
+
+.zm-next { padding: 0 0 clamp(40px, 5vw, 72px); position: relative; z-index: 2; }
+.zm-next .zm-broadcast { max-width: 640px; margin: 0 auto; }
+.zm-gold .zm-broadcast { background: rgba(226, 181, 90, 0.07); border-color: rgba(226, 181, 90, 0.3); box-shadow: 0 30px 90px rgba(185, 135, 58, 0.16); }
+.zm-gold .zm-tile--featured { background: linear-gradient(135deg, rgba(226, 181, 90, 0.16), rgba(185, 135, 58, 0.1)), var(--bg-card); border-color: rgba(226, 181, 90, 0.55); }
+.zm-gold .zm-signup .zm-card { border-color: rgba(226, 181, 90, 0.45); box-shadow: 0 30px 90px rgba(185, 135, 58, 0.14); }
+.zm-gold .zm-field input[type="text"],
+.zm-gold .zm-field input[type="email"],
+.zm-gold .zm-field input[type="tel"] { border-color: #8f7d57; }
+.zm-gold .zm-field input:focus { outline-color: rgba(226, 181, 90, 0.5); border-color: var(--blue); }
+.zm-gold .zm-check input { accent-color: #e2b55a; }
+.zm-statusline { margin: 0 0 18px; }
+.zm-statusline .zm-label { margin-bottom: 4px; color: var(--blue); }
+.zm-statusline__text { display: block; font-size: 20px; font-weight: 700; line-height: 1.35; }
+
+/* ---- where-to-watch note above the show cards on the home page ---- */
+.zm-shows-note { margin: 0 0 28px; max-width: 46em; }
+
 /* ---- the status card on the home page ---- */
 .zm-home {
   display: grid;

@@ -748,6 +748,26 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
   transition: border-color 0.3s ease, transform 0.4s ease, box-shadow 0.4s ease;
 }
 
+/* Title card used where a show has no video thumbnail to show. */
+.featured__visual--type {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 clamp(20px, 3vw, 40px);
+  font-family: var(--display);
+  font-size: clamp(22px, 2.3vw, 36px);
+  overflow-wrap: anywhere;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--text);
+  border-color: var(--border-bright);
+  background:
+    radial-gradient(ellipse at top right, rgba(147, 197, 253, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse at bottom left, rgba(196, 181, 253, 0.16) 0%, transparent 55%),
+    var(--bg-card);
+}
+
 .featured__visual:hover {
   border-color: var(--blue);
   transform: translateY(-3px);
@@ -1024,6 +1044,10 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 }
 
 .show-card:hover .show-card__art img { transform: scale(1.04); }
+
+/* Size the title to the card, so long show names never clip on narrow columns. */
+.show-card__art--type { container-type: inline-size; }
+.show-card__art--type span { font-size: clamp(17px, 9.6cqw, 34px); overflow-wrap: anywhere; }
 
 .show-card__art--type {
   display: flex;
