@@ -1,9 +1,10 @@
-/* The entrance song on /updates/, "Strike the Match".
+/* The entrance song on /updates/, "110%".
    It tries to start by itself every time the page opens, softly: it fades in from silence to a low
    volume, and it never loops. Most phones and many browsers block sound until the visitor
    asks for it; then the button simply offers to play it.
    The visitor's volume and mute are remembered. A visitor who muted it is not played to again.
-   It stops for anything else that plays, and when the visitor leaves the tab. */
+   It keeps playing while the visitor looks at other tabs and links. It stops for anything else that
+   plays on this page, and for links to places with sound of their own, such as the Rumble broadcast. */
 (function () {
   'use strict';
   var box = document.getElementById('zm-sound');
@@ -60,8 +61,8 @@
     box.classList.toggle('is-playing', on);
     box.classList.toggle('is-muted', audio.muted);
     box.classList.toggle('is-sounding', on && !audio.muted);
-    playBtn.setAttribute('aria-label', on ? 'Pause the song “Strike the Match”' : 'Play the song “Strike the Match”');
-    label.textContent = on ? '“Strike the Match”' : 'Play “Strike the Match”';
+    playBtn.setAttribute('aria-label', on ? 'Pause the song “110%”' : 'Play the song “110%”');
+    label.textContent = on ? '“110%”' : 'Play “110%”';
     muteBtn.setAttribute('aria-label', audio.muted ? 'Unmute the song' : 'Mute the song');
     muteBtn.hidden = !started;
     if (vol) vol.hidden = !started || !canVol;
@@ -109,7 +110,8 @@
     setVol(target);
   });
 
-  // Give way to any other sound or video on the page, to embedded players, and to links that open elsewhere.
+  // Give way to any other sound or video on the page, to embedded players, and to links that open a player elsewhere.
+  var HAS_SOUND = /(^|\.)(rumble|youtube|spotify|tiktok|podcasts\.apple|music\.apple)\.com$/i;
   function otherPlaying() {
     return [].some.call(document.querySelectorAll('audio, video'), function (m) { return m !== audio && !m.paused && !m.muted; });
   }
@@ -119,9 +121,9 @@
   });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[target="_blank"]');
-    if (a) stop();
+    if (a && HAS_SOUND.test(a.hostname)) stop();
   });
-  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else enter(); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) enter(); });
 
   var tried = false;
   function enter() {
