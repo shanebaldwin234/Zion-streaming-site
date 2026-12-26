@@ -20,6 +20,7 @@
 <link rel="canonical" href="https://www.zionstreaming.com/updates/">
 <link rel="stylesheet" href="/styles.css?v=1225c">
 <link rel="stylesheet" href="/updates.css?v=1225d">
+<link rel="stylesheet" href="/updates-hero.css?v=1225b">
 <noscript><style>.zm-count{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
@@ -58,15 +59,29 @@
   </div>
 </header>
 
+<div class="zm-sound" id="zm-sound" role="group" aria-label="Entrance song" hidden>
+  <audio id="zm-song" src="/audio/110-percent.mp3" preload="none"></audio>
+  <button type="button" id="zm-sound-play" aria-label="Play the song 110%">
+    <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.500-7.500z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    <span id="zm-sound-label">Play 110%</span>
+  </button>
+  <button type="button" id="zm-sound-mute" aria-label="Mute the song" hidden>
+    <svg class="i-loud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/></svg>
+    <svg class="i-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/></svg>
+  </button>
+</div>
+
 <main class="zm-page">
 
 <section class="mission">
   <div class="wrap mission__inner">
     <p class="mission__eyebrow">Zion Media update</p>
     <h1 class="mission__title"><span>The mission</span> <span class="mission__gold">does not stop.</span></h1>
-    <div class="mission__art">
-      <img src="/images/mission-hero-wide.jpg" srcset="/images/mission-hero-wide-960.jpg 960w, /images/mission-hero-wide.jpg 1672w" sizes="(min-width: 900px) 1240px, 145vw" width="1672" height="941" decoding="async" fetchpriority="high" alt="A great crowd on a hillside at dawn, each person carrying a small flame.">
-    </div>
+    <picture class="mission__scene">
+      <source media="(min-width: 900px)" srcset="/images/zion-hero-desktop.webp" type="image/webp" width="1672" height="941">
+      <img src="/images/zion-hero-mobile.webp" width="941" height="1672" decoding="async" fetchpriority="high" alt="">
+    </picture>
     <div class="mission__lower">
       <div class="mission__copy">
         <p>On December 24, YouTube removed the Zion Media channel. While we pursue a review of that decision, our work continues.</p>
@@ -309,6 +324,7 @@
 </footer>
 
 <script src="/updates.js?v=1225c" defer></script>
+<script src="/updates-sound.js?v=1225a" defer></script>
 <script src="/channel-notice.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

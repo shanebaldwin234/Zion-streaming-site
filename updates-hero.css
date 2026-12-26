@@ -1,0 +1,150 @@
+/* ============================================================
+   UPDATES HERO: the "crowd at dawn" redesign of /updates/.
+   Loaded by updates/index.html only, after updates.css, because
+   channel-notice.js loads updates.css on every other page.
+   ============================================================ */
+.zm-gold {
+  --bg: #080808;
+  --text: #f7f4ea;
+  --blue: #d7b566;
+  --blue-bright: #f0d794;
+  --gold-hi: #f9e5a5;
+  --gold-lo: #a88543;
+}
+
+/* ---- hero: phones and small tablets, stacked and centred ---- */
+.zm-gold .mission { padding-top: clamp(28px, 6vw, 48px); background: var(--bg); }
+.zm-gold .mission::before { display: none; }
+.zm-gold .mission__title { color: var(--text); font-size: clamp(2.3rem, 11.2vw, 5.75rem); }
+
+.mission__scene {
+  display: block;
+  position: relative;
+  z-index: 1;
+  margin: -13vw calc(-1 * var(--gutter)) 0;
+}
+/* Full width of the portrait art, so nobody at the edges is cut off; only empty sky and grass are trimmed. */
+.mission__scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 941 / 900;
+  object-fit: cover;
+  object-position: 50% 56%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 86%, transparent 100%);
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  .mission__scene { margin-top: -9vw; }
+  .mission__scene img { aspect-ratio: 941 / 640; object-position: 50% 58%; }
+}
+.zm-gold .mission__lower { margin-top: -10px; }
+.zm-gold .mission__copy p { font-size: clamp(19px, 1.4vw, 21px); }
+.zm-gold .mission__copy .mission__strong {
+  margin-top: 18px;
+  padding-top: 0;
+  background: none;
+  font-size: clamp(21px, 2vw, 28px);
+  text-wrap: balance;
+}
+
+/* ---- buttons ---- */
+.zm-gold .mission__btn:not(.btn--ghost) {
+  color: #120d04;
+  background:
+    radial-gradient(ellipse 46% 130% at 50% 105%, rgba(255, 248, 220, 0.85) 0%, transparent 70%),
+    radial-gradient(ellipse 30% 90% at 12% 10%, rgba(255, 244, 205, 0.6) 0%, transparent 72%),
+    linear-gradient(105deg, #b8924a 0%, #f9e5a5 28%, #d7b566 52%, #f9e5a5 76%, #b8924a 100%);
+}
+.zm-gold .mission__btn.btn--ghost {
+  border: 2px solid var(--blue);
+  background: #0b0b0a;
+  color: var(--text);
+}
+.zm-gold .mission__btn.btn--ghost:hover { background: #17130a; border-color: var(--gold-hi); }
+.zm-gold .mission__btn:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 5px; }
+.zm-gold .mission__btn:active { transform: translateY(1px); filter: brightness(0.9); }
+
+/* ---- hero: computers, words on the left and the crowd on the right ---- */
+@media (min-width: 900px) {
+  .zm-gold .mission {
+    display: flex;
+    align-items: center;
+    min-height: min(56vw, 100vh - 76px, 960px);
+    padding: clamp(36px, 4vw, 64px) 0;
+  }
+  .zm-gold .mission__inner { position: static; width: 100%; }
+  .zm-gold .mission__eyebrow { justify-content: flex-start; padding-left: 0; }
+  .zm-gold .mission__eyebrow::before { display: none; }
+  .zm-gold .mission__title { font-size: clamp(3rem, 5.5vw, 6.25rem); text-align: left; }
+
+  /* The whole picture, uncropped, resting on the bottom right corner. */
+  .mission__scene {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    width: min(90%, 1800px);
+    margin: 0;
+  }
+  .mission__scene img {
+    aspect-ratio: auto;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 24%, #000 90%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 24%, #000 90%, transparent 100%);
+  }
+  .mission__scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #080808 0%, rgba(8, 8, 8, 0.9) 26%, rgba(8, 8, 8, 0.62) 38%, transparent 54%);
+  }
+
+  .zm-gold .mission__lower { max-width: min(43vw, 640px); margin: 26px 0 0; text-align: left; }
+  .zm-gold .mission__actions { margin: 32px 0 0; }
+  .zm-gold .mission__btn { padding-inline: 14px; }
+  .zm-gold .mission__embers { left: 45%; }
+}
+@media (min-width: 900px) and (max-width: 1239px) {
+  .zm-gold .mission__actions { grid-template-columns: 1fr; max-width: 380px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zm-gold .mission__btn:active { transform: none; }
+}
+
+/* ---- the entrance song's control ---- */
+.zm-sound {
+  position: fixed;
+  z-index: 90;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  border: 1px solid rgba(215, 181, 102, 0.6);
+  border-radius: 100px;
+  background: rgba(8, 8, 8, 0.92);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6), 0 0 18px rgba(215, 181, 102, 0.14);
+}
+.zm-sound button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 100px;
+  background: transparent;
+  color: var(--blue-bright);
+  font: 600 17px/1 var(--body);
+  cursor: pointer;
+}
+.zm-sound button:hover { background: rgba(215, 181, 102, 0.16); color: var(--gold-hi); }
+.zm-sound button:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 2px; }
+.zm-sound button:active { background: rgba(215, 181, 102, 0.28); }
+.zm-sound svg { flex: none; width: 20px; height: 20px; }
+.zm-sound .i-pause, .zm-sound .i-muted,
+.zm-sound.is-playing .i-play, .zm-sound.is-muted .i-loud { display: none; }
+.zm-sound.is-playing .i-pause, .zm-sound.is-muted .i-muted { display: block; }
+.zm-gold .footer { padding-bottom: 90px; }
