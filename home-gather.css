@@ -108,6 +108,7 @@ h2 { font-size: clamp(30px, 3.2vw, 44px); font-weight: 800; line-height: 1.1; le
 .zh-show::after { background: linear-gradient(180deg, rgba(10,11,13,.66), rgba(10,11,13,.08) 34%, rgba(10,11,13,.28) 56%, rgba(10,11,13,.95)); }
 .zh-show:hover, .zh-show:focus-visible { outline-color: rgba(230,198,127,.9); box-shadow: 0 20px 46px -20px rgba(230,198,127,.55); transform: translateY(-3px); }
 .zh-show:hover::before, .zh-show:focus-visible::before { transform: scale(1.06); }
+.zh-show:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .zh-show__icon { position: absolute; top: 18px; left: 18px; width: clamp(40px, 3.4vw, 50px); color: #e6c67f; filter: drop-shadow(0 1px 5px rgba(0,0,0,.75)); }
 .zh-show__when { font-size: 17px; font-weight: 600; letter-spacing: .04em; color: #e6c67f; }
 .zh-show__when::before { content: ''; display: block; width: 34px; height: 2px; margin-bottom: 12px; background: #e6c67f; }
@@ -133,7 +134,8 @@ h2 { font-size: clamp(30px, 3.2vw, 44px); font-weight: 800; line-height: 1.1; le
 .zh-partner__logo--photo img { object-position: 22% 50%; }
 .zh-partner h3 { margin-top: 20px; font-size: 25px; font-weight: 800; line-height: 1.2; letter-spacing: -0.015em; }
 .zh-partner p { margin-top: 8px; line-height: 1.5; color: var(--soft); }
-.zh-partner .zh-partner__note { font-size: 17px; color: var(--mute); }
+.zh-partner .zh-partner__note { font-size: 18px; color: var(--mute); }
+.zh-partner .zh-link { padding: 9px 0; }
 .zh-partner details { margin-top: 10px; margin-bottom: 18px; }
 .zh-partner summary { padding: 10px 0; font-weight: 600; cursor: pointer; color: var(--gold-text); }
 .zh-partner .zh-btn { margin-top: auto; margin-bottom: 20px; padding-inline: 12px; }
@@ -156,7 +158,7 @@ h2 { font-size: clamp(30px, 3.2vw, 44px); font-weight: 800; line-height: 1.1; le
 .zh-foot .zh-wrap { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 36px 32px; padding-bottom: 32px; }
 .zh-foot .zh-wrap::before { content: ''; grid-column: 1 / -1; height: 1px; background: var(--line); }
 .zh-foot h3 { margin-bottom: 8px; font-size: 19px; font-weight: 700; }
-.zh-foot li a, .zh-foot p a { display: inline-block; padding: 7px 0; color: var(--soft); }
+.zh-foot li a, .zh-foot p a { display: inline-block; min-width: 44px; padding: 9px 0; color: var(--soft); }
 .zh-foot a:hover { color: var(--gold-text); }
 .zh-foot__social { display: flex; gap: 4px; margin: 20px 0 6px -10px; }
 .zh-foot__social a { padding: 10px; }
