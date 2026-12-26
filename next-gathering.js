@@ -86,6 +86,10 @@
         case 'link':
           el.setAttribute('href', url);
           break;
+        case 'art': // the gathering's own picture, from the gathering site
+          if (/^\/[^\/]/.test(ev.hero_poster_url || '')) el.setAttribute('src', SITE + ev.hero_poster_url);
+          else el.setAttribute('src', '/images/awaken-gather-hero.webp');
+          break;
         case 'title':
           el.innerHTML = esc(name) + '.<br><em>' + esc(shortRange(ev.starts_on, ev.ends_on)) + '.</em>';
           break;
@@ -107,6 +111,7 @@
         case 'line': el.textContent = 'New gatherings are announced on theziongathering.com'; break;
         case 'link': el.setAttribute('href', SITE + '/upcoming'); break;
         case 'title': el.innerHTML = 'More soon.<br><em>Stay close.</em>'; break;
+        case 'art': el.setAttribute('src', '/images/awaken-gather-hero.webp'); break;
         case 'copy': el.textContent = 'The next gathering is being planned. See every upcoming and past gathering, or leave your email to hear first.'; break;
         case 'rows': el.innerHTML = ''; break;
       }
