@@ -1,4 +1,4 @@
-/* Shared by every page: the menu button on phones. */
+/* Every page but the home page (home-gather.js has its own): the menu button on phones. */
 (function () {
   'use strict';
   var btn = document.querySelector('.nav-toggle');

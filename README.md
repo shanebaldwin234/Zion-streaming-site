@@ -24,8 +24,8 @@ Static HTML, CSS, and SVG. No frameworks, no build step. Hosted on Vercel, with 
 ├── live/index.html, live.css   The live broadcast page
 ├── vault/index.html            The Vault
 ├── 404.html                    Not found
-├── styles.css                  Shared look for every page: colors, header, footer, panels
-├── home.css                    Home page only
+├── styles.css                  Shared look for every page but home: colors, header, footer, panels
+├── home-gather.css, .js        Home page only: its look, light/dark switch and menu
 ├── updates.css, updates-hero.css   Updates page only
 ├── site.js                     The menu button on phones
 ├── vercel.json                 /333 forwarding, caching and security headers
@@ -39,8 +39,8 @@ Any text edit can be done directly on GitHub by clicking the pencil icon on the 
 
 - **After changing any .css or .js file, run `python tools/stamp.py` and commit the pages it updates.** Browsers keep these files for a year, so without a new version returning visitors see the old one.
 - Pictures and audio are kept for 30 days. To replace one, give the new file a new name.
-- The header and footer are the same HTML on every page. Change one, change them all.
-- The security policy in `vercel.json` is report-only: it blocks nothing. A new outside script, font, frame or data address belongs in it.
+- The header and footer are the same HTML on every page except the home page, which has its own. Change one, change them all.
+- The security policy in `vercel.json` is report-only: it blocks nothing. A new outside script, font, frame, picture or data address belongs in it, and `python tools/stamp.py --check` names any inline code it does not list yet.
 
 ## Channel updates (added 2026-12-24)
 

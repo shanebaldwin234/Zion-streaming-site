@@ -1,8 +1,9 @@
 /* ============================================================
    ZION STREAMING: the one shared stylesheet. Black and champagne gold.
-   Every page loads this first. Page-only styles:
-     home.css                        the home page
+   Every page but the home page loads this first (home-gather.css is
+   the home page's own). Page-only styles:
      updates.css, updates-hero.css   the updates page
+     live.css                        the live page
    Nothing a visitor reads is smaller than 17px, and anything
    tapped is at least 44px tall.
 

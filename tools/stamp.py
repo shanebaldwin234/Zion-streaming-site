@@ -7,11 +7,12 @@ must change whenever the file does. Run this after editing any of them:
     python tools/stamp.py           rewrite the links in every page
     python tools/stamp.py --check   change nothing; fail if a link is out of date
 
-It also checks that the inline <script> and <style> blocks still match the fingerprints
-in the Content-Security-Policy in vercel.json.
+It also checks that the inline <script> and <style> blocks and style="..." attributes still
+match the fingerprints in the Content-Security-Policy in vercel.json.
 """
 import base64
 import hashlib
+import html
 import json
 import pathlib
 import re
@@ -20,6 +21,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LINK = re.compile(rb'((?:href|src)="/)([^"?#:]+\.(?:css|js))(?:\?v=[^"]*)?(")')
 INLINE = re.compile(rb'<(script|style)>(.*?)</\1>', re.S)
+ATTR = re.compile(rb'\sstyle="([^"]*)"')
 
 
 def pages():
@@ -31,6 +33,10 @@ def pages():
 def version(path):
     # line endings differ between Windows and the server; the version must not
     return hashlib.sha1(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8].encode()
+
+
+def fingerprint(body):
+    return 'sha256-' + base64.b64encode(hashlib.sha256(body).digest()).decode()
 
 
 def policy():
@@ -66,10 +72,12 @@ def main():
                 page.write_bytes(after)
                 print('updated', name)
 
-        for m in INLINE.finditer(after.replace(b'\r\n', b'\n')):
-            digest = 'sha256-' + base64.b64encode(hashlib.sha256(m.group(2)).digest()).decode()
-            if digest not in csp:
-                problems.append(f"{name}: inline <{m.group(1).decode()}> is not in the policy: '{digest}'")
+        text = after.replace(b'\r\n', b'\n')
+        inline = [(f'<{m.group(1).decode()}>', m.group(2)) for m in INLINE.finditer(text)]
+        inline += [('style attribute', html.unescape(m.group(1).decode()).encode()) for m in ATTR.finditer(text)]
+        for what, body in inline:
+            if fingerprint(body) not in csp:
+                problems.append(f"{name}: inline {what} is not in the policy: '{fingerprint(body)}'")
 
     for line in problems:
         print(line)
