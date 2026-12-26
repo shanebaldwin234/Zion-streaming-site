@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Give every stylesheet and script link a version made from the file's own contents.
+
+Browsers keep a versioned .css or .js file for a year (see vercel.json), so the version
+must change whenever the file does. Run this after editing any of them:
+
+    python tools/stamp.py           rewrite the links in every page
+    python tools/stamp.py --check   change nothing; fail if a link is out of date
+
+It also checks that the inline <script> and <style> blocks still match the fingerprints
+in the Content-Security-Policy in vercel.json.
+"""
+import base64
+import hashlib
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LINK = re.compile(rb'((?:href|src)="/)([^"?#:]+\.(?:css|js))(?:\?v=[^"]*)?(")')
+INLINE = re.compile(rb'<(script|style)>(.*?)</\1>', re.S)
+
+
+def pages():
+    for path in sorted(ROOT.rglob('*.html')):
+        if not any(part.startswith('.') or part == 'node_modules' for part in path.relative_to(ROOT).parts):
+            yield path
+
+
+def version(path):
+    # line endings differ between Windows and the server; the version must not
+    return hashlib.sha1(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8].encode()
+
+
+def policy():
+    config = json.loads((ROOT / 'vercel.json').read_text(encoding='utf-8'))
+    for rule in config.get('headers', []):
+        for header in rule['headers']:
+            if header['key'].startswith('Content-Security-Policy'):
+                return header['value']
+    return ''
+
+
+def main():
+    check = '--check' in sys.argv
+    csp = policy()
+    problems = []
+
+    for page in pages():
+        name = page.relative_to(ROOT).as_posix()
+        before = page.read_bytes()
+
+        def stamp(m):
+            target = ROOT / m.group(2).decode()
+            if not target.is_file():
+                problems.append(f'{name}: links to a missing file /{m.group(2).decode()}')
+                return m.group(0)
+            return m.group(1) + m.group(2) + b'?v=' + version(target) + m.group(3)
+
+        after = LINK.sub(stamp, before)
+        if after != before:
+            if check:
+                problems.append(f'{name}: a version is out of date; run python tools/stamp.py')
+            else:
+                page.write_bytes(after)
+                print('updated', name)
+
+        for m in INLINE.finditer(after.replace(b'\r\n', b'\n')):
+            digest = 'sha256-' + base64.b64encode(hashlib.sha256(m.group(2)).digest()).decode()
+            if digest not in csp:
+                problems.append(f"{name}: inline <{m.group(1).decode()}> is not in the policy: '{digest}'")
+
+    for line in problems:
+        print(line)
+    sys.exit(1 if problems else 0)
+
+
+if __name__ == '__main__':
+    main()

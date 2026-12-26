@@ -17,16 +17,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="The story behind Zion Media and Zion Streaming — and the people doing the work.">
-<link rel="stylesheet" href="/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body>
+<body class="zm-gold zm-sub">
 
-<div class="atmo atmo--1" aria-hidden="true"></div>
-<div class="atmo atmo--2" aria-hidden="true"></div>
-<div class="atmo atmo--3" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 
@@ -37,21 +38,28 @@
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
     <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <img src="/images/zion-streaming-logo.png" alt="Zion Streaming">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
-        <a href="/about/" class="active">About</a>
+        <a href="/updates/">Updates</a>
+        <a href="/about/" class="active" aria-current="page">About</a>
+        <a href="/vault/">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
         <a href="https://seerscriptures.com">SEER</a>
         <a href="https://www.theziongathering.com">Gatherings</a>
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('open');">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
+
+<main>
 
 <!-- PAGE HEADER -->
 <section class="pagehead">
@@ -67,7 +75,7 @@
 </section>
 
 <!-- OUR MISSION: Shane's statement, word for word. Do not reword without Jordan and Shane. -->
-<section class="section" id="mission">
+<section class="b-sec" id="mission">
   <div class="wrap">
 
     <div class="manifesto">
@@ -76,7 +84,7 @@
         Building<br><em>Zion.</em>
       </div>
 
-      <div class="manifesto__body">
+      <div class="manifesto__body b-panel">
         <p><strong>Building Zion One Video at a Time.</strong></p>
         <p>
           Zion Media is dedicated to awakening the children of God, gathering the servants of Jesus Christ, uncovering hidden treasures of knowledge, and preparing a people for the establishment of Zion.
@@ -105,7 +113,7 @@
 </section>
 
 <!-- STUDIO STORY -->
-<section class="section">
+<section class="b-sec">
   <div class="wrap">
 
     <div class="manifesto">
@@ -114,7 +122,7 @@
         How it<br><em>began.</em>
       </div>
 
-      <div class="manifesto__body">
+      <div class="manifesto__body b-panel">
         <p>
           Zion Media was started by three men who wanted to talk about scripture the way it deserves to be talked about — without the carefully managed safety of a Sunday lesson and without the cynicism of the internet. <strong>Bold, careful, reverent, and unafraid.</strong>
         </p>
@@ -131,18 +139,17 @@
 </section>
 
 <!-- TEAM -->
-<section class="section">
+<section class="b-sec">
   <div class="wrap">
-    <div class="section-head">
-      <div class="section-head__num">§ 02</div>
-      <h2 class="section-head__title">The hosts.</h2>
-      <div class="section-head__meta">Three voices · one work</div>
+    <div class="b-sec__head">
+      <span class="b-sec__num">§ 02</span>
+      <h2 class="zm-h2">The hosts.</h2>
+      <span class="b-sec__meta">Three voices · one work</span>
     </div>
-  </div>
 
-  <div class="team">
+    <div class="team">
 
-    <article class="team-member">
+    <article class="team-member b-panel">
       <div class="team-member__num">i.</div>
       <h3 class="team-member__name">Shane Baldwin</h3>
       <div class="team-member__role">Founder · Host</div>
@@ -152,7 +159,7 @@
       </div>
     </article>
 
-    <article class="team-member">
+    <article class="team-member b-panel">
       <div class="team-member__num">ii.</div>
       <h3 class="team-member__name">Latter-Day Chad</h3>
       <div class="team-member__role">Co-host</div>
@@ -162,7 +169,7 @@
       </div>
     </article>
 
-    <article class="team-member">
+    <article class="team-member b-panel">
       <div class="team-member__num">iii.</div>
       <h3 class="team-member__name">David Douglas</h3>
       <div class="team-member__role">Co-host · Founder, Get Ahead Teams</div>
@@ -173,16 +180,17 @@
     </article>
 
   </div>
+  </div>
 </section>
 
 <!-- TENETS -->
-<section class="section section--bordered">
+<section class="b-sec">
   <div class="wrap">
 
-    <div class="section-head">
-      <div class="section-head__num">§ 03</div>
-      <h2 class="section-head__title">What we hold.</h2>
-      <div class="section-head__meta">A short statement</div>
+    <div class="b-sec__head">
+      <span class="b-sec__num">§ 03</span>
+      <h2 class="zm-h2">What we hold.</h2>
+      <span class="b-sec__meta">A short statement</span>
     </div>
 
     <div class="manifesto">
@@ -190,7 +198,7 @@
         <em>Four<br>tenets.</em>
       </div>
 
-      <div class="manifesto__body">
+      <div class="manifesto__body b-panel">
         <p><strong>1. The Restoration is not finished.</strong> The work of the Restoration of all things is ongoing. Scripture, history, and revelation continue to unfold for those who study them.</p>
         <p><strong>2. Hard questions are sacred.</strong> Truth survives scrutiny. We do not flinch from difficult passages, contested doctrines, or the gaps that careful study reveals.</p>
         <p><strong>3. Gathering is a real thing.</strong> The gathering of Israel is not a metaphor and not a marketing strategy. It happens one person, one family, one covenant at a time.</p>
@@ -215,13 +223,20 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="footer__inner">
+
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="mark"><img src="/images/zion-streaming-logo.png" alt="Zion Streaming"></div>
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
         <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
       </div>
+
       <div class="footer__col">
         <h6>Explore</h6>
         <ul>
@@ -233,6 +248,7 @@
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Watch &amp; listen</h6>
         <ul>
@@ -243,6 +259,7 @@
           <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Sister works</h6>
         <ul>
@@ -254,21 +271,26 @@
         </ul>
       </div>
     </div>
+
     <div class="footer__bottom">
       <div>© 2026 Zion Streaming · All rights reserved</div>
       <div class="footer__social">
-        <a href="/updates/">Updates</a>
-        <a href="https://www.instagram.com/zionstreaming/">Instagram</a>
-        <a href="https://x.com/zionstreaming">X</a>
-        <a href="https://www.tiktok.com/@zionstreaming">TikTok</a>
-        <a href="https://discord.com/invite/e9yVQjNVRW">Discord</a>
+        <a href="/updates/" aria-label="Updates">Updates</a>
+        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram">Instagram</a>
+        <a href="https://x.com/zionstreaming" aria-label="X / Twitter">X</a>
+        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
+        <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
       </div>
-      <div><a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a></div>
+      <div>
+        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
+      </div>
     </div>
+
   </div>
 </footer>
 
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

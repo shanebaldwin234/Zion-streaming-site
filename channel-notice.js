@@ -16,11 +16,6 @@
   }
 
   if (onHub || document.querySelector('.zm-notice')) return;
-  var css = document.createElement('link');
-  css.rel = 'stylesheet';
-  css.href = '/updates.css?v=1225d';
-  document.head.appendChild(css);
-
   var band = document.createElement('div');
   band.className = 'zm-notice';
   band.setAttribute('role', 'region');

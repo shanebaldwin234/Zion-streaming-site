@@ -17,16 +17,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="The podcasts and documentary work of Zion Media. The Watchmen's Cry, Isaiah Revealed, Unsealed, and Restoration Decoded.">
-<link rel="stylesheet" href="/styles.css?v=1225c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body>
+<body class="zm-gold zm-sub">
 
-<div class="atmo atmo--1" aria-hidden="true"></div>
-<div class="atmo atmo--2" aria-hidden="true"></div>
-<div class="atmo atmo--3" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 
@@ -36,10 +37,14 @@
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
     <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <img src="/images/zion-streaming-logo.png" alt="Zion Streaming">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
+        <a href="/updates/">Updates</a>
         <a href="/about/">About</a>
         <a href="/vault/">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
@@ -48,10 +53,12 @@
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('open');">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
+
+<main>
 
 <section class="pagehead">
   <div class="pagehead__inner">
@@ -66,21 +73,21 @@
 </section>
 
 <!-- THE WATCHMEN'S CRY -->
-<section class="section" id="watchmens-cry">
+<section class="b-sec" id="watchmens-cry">
   <div class="wrap">
     <div class="featured">
       <div>
-        <div class="eyebrow eyebrow--muted mb-32">i. — Flagship</div>
+        <div class="eyebrow">i. — Flagship</div>
         <h2 class="display-lg">The Watchmen's Cry.</h2>
-        <p class="lede" style="margin-top:24px">
+        <p class="lede">
           A show about the last days. Prophecy, signs of the times, and the work of the watchmen on the wall. Long-form conversations with the people doing the work and reading the signs.
         </p>
-        <div class="featured__row mt-32">
+        <div class="featured__row">
           <span>Weekly</span>
           <span class="dot"></span>
           <span>Rumble · Apple · Spotify</span>
         </div>
-        <div class="mt-32" style="display:flex;gap:14px;flex-wrap:wrap">
+        <div class="btn-row">
           <a href="/updates/" class="btn">Where to watch <span class="arrow"></span></a>
           <a href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j" class="btn btn--ghost">Listen on Spotify <span class="arrow"></span></a>
         </div>
@@ -94,7 +101,7 @@
 </section>
 
 <!-- ISAIAH REVEALED -->
-<section class="section section--bordered" id="isaiah-revealed">
+<section class="b-sec" id="isaiah-revealed">
   <div class="wrap">
     <div class="featured">
       <a href="/updates/" class="featured__visual featured__visual--type">
@@ -102,17 +109,17 @@
       </a>
 
       <div>
-        <div class="eyebrow eyebrow--muted mb-32">ii. — Scripture</div>
+        <div class="eyebrow">ii. — Scripture</div>
         <h2 class="display-lg"><em>Isaiah</em> Revealed.</h2>
-        <p class="lede" style="margin-top:24px">
+        <p class="lede">
           A verse-by-verse work of unsealing Isaiah and the prophets. We treat the text as if it actually means what it says — because it does — and we follow the threads where they lead.
         </p>
-        <div class="featured__row mt-32">
+        <div class="featured__row">
           <span>Ongoing</span>
           <span class="dot"></span>
           <span>Rumble</span>
         </div>
-        <div class="mt-32">
+        <div class="btn-row">
           <a href="/updates/" class="btn">Browse episodes <span class="arrow"></span></a>
         </div>
       </div>
@@ -121,21 +128,21 @@
 </section>
 
 <!-- UNSEALED -->
-<section class="section section--bordered" id="unsealed">
+<section class="b-sec" id="unsealed">
   <div class="wrap">
     <div class="featured">
       <div>
-        <div class="eyebrow eyebrow--muted mb-32">iii. — Doctrine</div>
+        <div class="eyebrow">iii. — Doctrine</div>
         <h2 class="display-lg">Unsealed.</h2>
-        <p class="lede" style="margin-top:24px">
+        <p class="lede">
           The doctrines that were hidden in plain sight. The three-tier Godhead. The Servant. The architecture of the celestial path. The patterns the Deuteronomist reform tried to erase — and the patterns Joseph Smith restored.
         </p>
-        <div class="featured__row mt-32">
+        <div class="featured__row">
           <span>Ongoing</span>
           <span class="dot"></span>
           <span>Deep-doctrine series</span>
         </div>
-        <div class="mt-32">
+        <div class="btn-row">
           <a href="/updates/" class="btn">Watch the series <span class="arrow"></span></a>
         </div>
       </div>
@@ -148,27 +155,26 @@
 </section>
 
 <!-- DOCUMENTARIES -->
-<section class="section section--bordered" id="documentaries">
+<section class="b-sec" id="documentaries">
   <div class="wrap">
     <div class="featured">
-      <div style="background:var(--bg-card);border:1px solid var(--border-bright);border-radius:8px;color:var(--text);padding:clamp(24px,5vw,48px) clamp(20px,4vw,40px);display:flex;flex-direction:column;justify-content:center;aspect-ratio:16/9;position:relative;overflow:hidden">
-        <div style="position:absolute;inset:0;background:radial-gradient(ellipse at top right,rgba(147,197,253,0.18) 0%,transparent 55%),radial-gradient(ellipse at bottom left,rgba(196,181,253,0.18) 0%,transparent 55%);pointer-events:none"></div>
-        <div style="font-size:18px;letter-spacing:0.12em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-weight:700;margin-bottom:20px;position:relative">Coming 2026</div>
-        <div style="font-family:var(--display);font-size:clamp(28px,5vw,72px);line-height:0.95;letter-spacing:-0.02em;font-weight:900;text-transform:uppercase;position:relative">Restoration<br><span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent">Decoded.</span></div>
+      <div class="featured__visual featured__visual--type">
+        <span class="featured__soon">Coming 2026</span>
+        <span>Restoration</span><span class="grad-text">Decoded.</span>
       </div>
 
       <div>
-        <div class="eyebrow eyebrow--muted mb-32">iv. — New for 2026</div>
+        <div class="eyebrow">iv. — New for 2026</div>
         <h2 class="display-lg">Documentary.</h2>
-        <p class="lede" style="margin-top:24px">
+        <p class="lede">
           Zion Streaming Documentaries is the new flagship — long-form, cinematic deep-dives on the questions worth a real production budget. Modeled on the best of the form. Built for the Restoration.
         </p>
-        <div class="featured__row mt-32">
+        <div class="featured__row">
           <span>In production</span>
           <span class="dot"></span>
           <span>First release · 2026</span>
         </div>
-        <div class="mt-32">
+        <div class="btn-row">
           <a href="/contact/" class="btn btn--ghost">Get notified <span class="arrow"></span></a>
         </div>
       </div>
@@ -177,12 +183,12 @@
 </section>
 
 <!-- LISTEN EVERYWHERE -->
-<section class="section section--bordered">
+<section class="b-sec">
   <div class="wrap">
-    <div class="section-head">
-      <div class="section-head__num">§ 05</div>
-      <h2 class="section-head__title">Listen anywhere.</h2>
-      <div class="section-head__meta">Every show · every platform</div>
+    <div class="b-sec__head">
+      <span class="b-sec__num">§ 05</span>
+      <h2 class="zm-h2">Listen anywhere.</h2>
+      <span class="b-sec__meta">Every show · every platform</span>
     </div>
 
     <div class="music__platforms">
@@ -213,13 +219,20 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="footer__inner">
+
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="mark"><img src="/images/zion-streaming-logo.png" alt="Zion Streaming"></div>
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
         <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
       </div>
+
       <div class="footer__col">
         <h6>Explore</h6>
         <ul>
@@ -231,6 +244,7 @@
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Watch &amp; listen</h6>
         <ul>
@@ -241,6 +255,7 @@
           <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Sister works</h6>
         <ul>
@@ -252,21 +267,26 @@
         </ul>
       </div>
     </div>
+
     <div class="footer__bottom">
       <div>© 2026 Zion Streaming · All rights reserved</div>
       <div class="footer__social">
-        <a href="/updates/">Updates</a>
-        <a href="https://www.instagram.com/zionstreaming/">Instagram</a>
-        <a href="https://x.com/zionstreaming">X</a>
-        <a href="https://www.tiktok.com/@zionstreaming">TikTok</a>
-        <a href="https://discord.com/invite/e9yVQjNVRW">Discord</a>
+        <a href="/updates/" aria-label="Updates">Updates</a>
+        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram">Instagram</a>
+        <a href="https://x.com/zionstreaming" aria-label="X / Twitter">X</a>
+        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
+        <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
       </div>
-      <div><a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a></div>
+      <div>
+        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
+      </div>
     </div>
+
   </div>
 </footer>
 
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

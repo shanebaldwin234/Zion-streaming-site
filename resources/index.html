@@ -17,16 +17,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="Study materials, archives, and reference resources from Zion Media.">
-<link rel="stylesheet" href="/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body>
+<body class="zm-gold zm-sub">
 
-<div class="atmo atmo--1" aria-hidden="true"></div>
-<div class="atmo atmo--2" aria-hidden="true"></div>
-<div class="atmo atmo--3" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 
@@ -36,10 +37,14 @@
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
     <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <img src="/images/zion-streaming-logo.png" alt="Zion Streaming">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
+        <a href="/updates/">Updates</a>
         <a href="/about/">About</a>
         <a href="/vault/">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
@@ -48,10 +53,12 @@
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('open');">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
+
+<main>
 
 <section class="pagehead">
   <div class="pagehead__inner">
@@ -66,13 +73,13 @@
 </section>
 
 <!-- RESOURCES LIST -->
-<section class="section">
+<section class="b-sec">
   <div class="wrap">
 
-    <div class="section-head">
-      <div class="section-head__num">§ 01</div>
-      <h2 class="section-head__title">The library.</h2>
-      <div class="section-head__meta">Free unless noted</div>
+    <div class="b-sec__head">
+      <span class="b-sec__num">§ 01</span>
+      <h2 class="zm-h2">The library.</h2>
+      <span class="b-sec__meta">Free unless noted</span>
     </div>
 
     <div class="resource-list">
@@ -118,14 +125,14 @@
 </section>
 
 <!-- SUBMIT YOUR OWN -->
-<section class="section section--bordered">
-  <div class="wrap" style="max-width:760px">
-    <div class="eyebrow eyebrow--muted no-rule mb-32">§ 02 — Submit a resource</div>
-    <h2 class="display-md mb-32">Found a manuscript or document that should be in the archive?</h2>
-    <p class="lede mb-48">
+<section class="b-sec">
+  <div class="wrap narrow">
+    <div class="eyebrow no-rule">§ 02 — Submit a resource</div>
+    <h2 class="display-md">Found a manuscript or document that should be in the archive?</h2>
+    <p class="lede">
       We are always building. If you have come across primary-source material, an out-of-print study, or a manuscript variant worth preserving — send it our way.
     </p>
-    <a href="/contact/" class="btn">Send us a resource <span class="arrow"></span></a>
+    <div class="btn-row"><a href="/contact/" class="btn">Send us a resource <span class="arrow"></span></a></div>
   </div>
 </section>
 
@@ -143,13 +150,20 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="footer__inner">
+
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="mark"><img src="/images/zion-streaming-logo.png" alt="Zion Streaming"></div>
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
         <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
       </div>
+
       <div class="footer__col">
         <h6>Explore</h6>
         <ul>
@@ -161,6 +175,7 @@
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Watch &amp; listen</h6>
         <ul>
@@ -171,6 +186,7 @@
           <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
         </ul>
       </div>
+
       <div class="footer__col">
         <h6>Sister works</h6>
         <ul>
@@ -182,21 +198,26 @@
         </ul>
       </div>
     </div>
+
     <div class="footer__bottom">
       <div>© 2026 Zion Streaming · All rights reserved</div>
       <div class="footer__social">
-        <a href="/updates/">Updates</a>
-        <a href="https://www.instagram.com/zionstreaming/">Instagram</a>
-        <a href="https://x.com/zionstreaming">X</a>
-        <a href="https://www.tiktok.com/@zionstreaming">TikTok</a>
-        <a href="https://discord.com/invite/e9yVQjNVRW">Discord</a>
+        <a href="/updates/" aria-label="Updates">Updates</a>
+        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram">Instagram</a>
+        <a href="https://x.com/zionstreaming" aria-label="X / Twitter">X</a>
+        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
+        <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
       </div>
-      <div><a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a></div>
+      <div>
+        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
+      </div>
     </div>
+
   </div>
 </footer>
 
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

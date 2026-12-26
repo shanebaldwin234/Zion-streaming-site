@@ -16,16 +16,17 @@
 <meta property="og:image:alt" content="Zion Streaming — Awaken & Gather">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
-<link rel="stylesheet" href="/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body>
+<body class="zm-gold zm-sub">
 
-<div class="atmo atmo--1" aria-hidden="true"></div>
-<div class="atmo atmo--2" aria-hidden="true"></div>
-<div class="atmo atmo--3" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 
@@ -34,9 +35,15 @@
     <div class="masthead__left">
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
-    <a href="/" class="masthead__logo"><span class="mark"></span><span>Zion Streaming</span></a>
+    <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
+    </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
+        <a href="/updates/">Updates</a>
         <a href="/about/">About</a>
         <a href="/vault/">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
@@ -45,10 +52,12 @@
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('open');">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
+
+<main>
 
 <section class="pagehead">
   <div class="pagehead__inner">
@@ -62,30 +71,30 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap" style="max-width:760px">
-    <div class="body-lg" style="display:flex;flex-direction:column;gap:24px">
+<section class="b-sec">
+  <div class="wrap narrow">
+    <div class="legal b-panel">
 
-      <h2 class="display-sm">Information we collect</h2>
+      <h2>Information we collect</h2>
       <p>We collect information you provide directly — such as email addresses when you contact us, sign up for events, or join our community. We also collect basic analytics data (page views, referrers, device type and approximate location) through Google Analytics, which sets its own cookies, to understand how the site is used. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>.</p>
 
-      <h2 class="display-sm">How we use it</h2>
+      <h2>How we use it</h2>
       <p>To respond to your inquiries, send updates if you've opted in, register you for events, and improve the site. We do not sell your data to anyone, for any reason, ever.</p>
 
-      <h2 class="display-sm">The updates list</h2>
-      <p>When you sign up on our <a href="/updates/" style="border-bottom:1px solid currentColor">updates page</a> we keep your email address, your first name if you give it, and your mobile number if you give it. We use them only to send you Zion Media updates. We text a number only if you ticked the box asking for texts; message and data rates may apply, and you can reply STOP at any time. Every email has a link that stops them. The list is stored with our database provider (Supabase) and emails are delivered by our email provider (Resend); neither may use it for anything else.</p>
+      <h2>The updates list</h2>
+      <p>When you sign up on our <a href="/updates/">updates page</a> we keep your email address, your first name if you give it, and your mobile number if you give it. We use them only to send you Zion Media updates. We text a number only if you ticked the box asking for texts; message and data rates may apply, and you can reply STOP at any time. Every email has a link that stops them. The list is stored with our database provider (Supabase) and emails are delivered by our email provider (Resend); neither may use it for anything else.</p>
 
-      <h2 class="display-sm">Third-party services</h2>
+      <h2>Third-party services</h2>
       <p>Some pages link to or embed third-party services (YouTube, Spotify, Apple Podcasts, Discord, Kajabi). When you interact with those services on our site, their own privacy policies apply.</p>
 
-      <h2 class="display-sm">Your rights</h2>
-      <p>You may request a copy of any data we hold about you, ask us to delete it, or unsubscribe from communications at any time. Email <a href="mailto:Info@zionstreaming.com" style="border-bottom:1px solid currentColor">Info@zionstreaming.com</a>.</p>
+      <h2>Your rights</h2>
+      <p>You may request a copy of any data we hold about you, ask us to delete it, or unsubscribe from communications at any time. Email <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>.</p>
 
-      <h2 class="display-sm">Changes</h2>
+      <h2>Changes</h2>
       <p>We may update this policy. Material changes will be posted here with an updated date.</p>
 
-      <h2 class="display-sm">Contact</h2>
-      <p>Questions? <a href="mailto:Info@zionstreaming.com" style="border-bottom:1px solid currentColor">Info@zionstreaming.com</a></p>
+      <h2>Contact</h2>
+      <p>Questions? <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a></p>
 
     </div>
   </div>
@@ -104,16 +113,74 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="footer__inner">
+
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
+        <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
+      </div>
+
+      <div class="footer__col">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/vault/">The Vault</a></li>
+          <li><a href="/shows/">Shows</a></li>
+          <li><a href="https://www.theziongathering.com">Gatherings</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h6>Watch &amp; listen</h6>
+        <ul>
+          <li><a href="/updates/">Updates</a></li>
+          <li><a href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894">Apple Podcasts</a></li>
+          <li><a href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j">Spotify</a></li>
+          <li><a href="https://discord.com/invite/e9yVQjNVRW">Discord</a></li>
+          <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h6>Sister works</h6>
+        <ul>
+          <li><a href="https://www.oraqelcode.com">Oraqel Code</a></li>
+          <li><a href="https://seerscriptures.com">SEER</a></li>
+          <li><a href="https://liveinvirtue.com">LiV Restoration</a></li>
+          <li><a href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener">Astradust</a></li>
+          <li><a href="https://www.theziongathering.com">The Zion Gathering</a></li>
+        </ul>
+      </div>
+    </div>
+
     <div class="footer__bottom">
       <div>© 2026 Zion Streaming · All rights reserved</div>
-      <div><a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a></div>
+      <div class="footer__social">
+        <a href="/updates/" aria-label="Updates">Updates</a>
+        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram">Instagram</a>
+        <a href="https://x.com/zionstreaming" aria-label="X / Twitter">X</a>
+        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
+        <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
+      </div>
+      <div>
+        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
+      </div>
     </div>
+
   </div>
 </footer>
 
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

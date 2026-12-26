@@ -14,17 +14,17 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-<link rel="stylesheet" href="/styles.css">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body>
+<body class="zm-gold zm-sub">
 
-<div class="atmo atmo--1" aria-hidden="true"></div>
-<div class="atmo atmo--2" aria-hidden="true"></div>
-<div class="atmo atmo--3" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
 <!-- MASTHEAD -->
@@ -34,26 +34,32 @@
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
     <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <img src="/images/zion-streaming-logo.png" alt="Zion Streaming">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
+        <a href="/updates/">Updates</a>
         <a href="/about/">About</a>
-        <a href="/vault/">The Vault</a>
+        <a href="/vault/" class="active" aria-current="page">The Vault</a>
         <a href="https://www.oraqelcode.com">Oraqel Code</a>
         <a href="https://seerscriptures.com">SEER</a>
         <a href="https://www.theziongathering.com">Gatherings</a>
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('open'); this.setAttribute('aria-expanded', document.getElementById('nav').classList.contains('open'));">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
 
+<main>
+
 <!-- LOCK SCREEN -->
 <section class="vault-page" id="lock-screen">
-  <div class="vault__lock">
+  <div class="vault__lock b-panel b-panel--cta">
     <div class="vault__icon">🔒</div>
     <h1 class="vault__title">The Vault</h1>
     <p class="vault__sub">Enter the 4-digit access code to view the archive.</p>
@@ -66,16 +72,18 @@
       maxlength="4"
       placeholder="••••"
       autocomplete="off"
+      aria-label="4-digit access code"
+      aria-describedby="error-msg"
       autofocus
     >
-    <button class="vault__btn" onclick="checkVaultCode()">Unlock</button>
-    <p class="vault__error" id="error-msg"></p>
+    <button type="button" class="vault__btn" id="unlock-btn">Unlock</button>
+    <p class="vault__error" id="error-msg" role="alert"></p>
   </div>
 </section>
 
 <!-- VAULT CONTENT (revealed on correct code) -->
 <section class="vault__content" id="vault-content">
-  <div class="container">
+  <div class="wrap">
 
     <div class="vault__hero">
       <h1 class="vault__title">The Vault</h1>
@@ -84,28 +92,28 @@
 
     <div class="vault__grid">
 
-      <article class="vault__doc">
+      <article class="vault__doc b-panel">
         <p class="vault__doc__type">Revelation · Sept 18, 2025</p>
         <h3>Concerning the Baptism of the Holy Ghost and the Sanctifying Fire of Zion</h3>
         <p>Received in the Batcave, Farmington, Utah — on the two witnesses of one holy process: the baptism of fire and the baptism of the Holy Ghost, and the sealing into Zion.</p>
         <a href="/vault/docs/revelation-baptism-holy-ghost-sanctifying-fire-2025-09-18.pdf" download target="_blank" rel="noopener">Download PDF →</a>
       </article>
 
-      <article class="vault__doc">
+      <article class="vault__doc b-panel">
         <p class="vault__doc__type">Coming Soon</p>
         <h3>Document Title</h3>
         <p>Document descriptions and download links will appear here.</p>
         <a href="#">Open →</a>
       </article>
 
-      <article class="vault__doc">
+      <article class="vault__doc b-panel">
         <p class="vault__doc__type">Coming Soon</p>
         <h3>Document Title</h3>
         <p>Document descriptions and download links will appear here.</p>
         <a href="#">Open →</a>
       </article>
 
-      <article class="vault__doc">
+      <article class="vault__doc b-panel">
         <p class="vault__doc__type">Coming Soon</p>
         <h3>Document Title</h3>
         <p>Document descriptions and download links will appear here.</p>
@@ -114,7 +122,7 @@
 
     </div>
 
-    <button class="vault__lockout" onclick="lockVault()">Lock the Vault</button>
+    <button type="button" class="vault__lockout" id="lock-btn">Lock the Vault</button>
   </div>
 </section>
 
@@ -132,12 +140,17 @@
 </section>
 
 <!-- FOOTER -->
+</main>
+
 <footer class="footer">
   <div class="footer__inner">
 
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="mark"><img src="/images/zion-streaming-logo.png" alt="Zion Streaming"></div>
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
         <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
       </div>
 
@@ -185,64 +198,18 @@
         <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
         <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
       </div>
+      <div>
+        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
+      </div>
     </div>
 
   </div>
 </footer>
 
-<script>
-  // Vault unlock logic — light gating, not real security
-  const VAULT_CODE = '3333';
+<script src="/vault/vault.js?v=6344c590"></script>
 
-  function unlockVault() {
-    document.getElementById('lock-screen').style.display = 'none';
-    document.getElementById('vault-content').classList.add('unlocked');
-  }
-
-  function lockVault() {
-    sessionStorage.removeItem('vault-unlocked');
-    document.getElementById('lock-screen').style.display = 'flex';
-    document.getElementById('vault-content').classList.remove('unlocked');
-    document.getElementById('code-input').value = '';
-    document.getElementById('error-msg').textContent = '';
-    document.getElementById('code-input').focus();
-  }
-
-  function checkVaultCode() {
-    const input = document.getElementById('code-input');
-    const err = document.getElementById('error-msg');
-    if (input.value === VAULT_CODE) {
-      sessionStorage.setItem('vault-unlocked', '1');
-      err.textContent = '';
-      unlockVault();
-    } else {
-      err.textContent = 'Incorrect code. Try again.';
-      input.value = '';
-      input.focus();
-    }
-  }
-
-  // Submit on Enter
-  document.getElementById('code-input').addEventListener('keydown', e => {
-    if (e.key === 'Enter') checkVaultCode();
-  });
-
-  // Auto-submit when 4 digits entered
-  document.getElementById('code-input').addEventListener('input', e => {
-    // Strip non-digits
-    e.target.value = e.target.value.replace(/[^0-9]/g, '');
-    if (e.target.value.length === 4) {
-      setTimeout(checkVaultCode, 80);
-    }
-  });
-
-  // Stay unlocked for the session if already verified
-  if (sessionStorage.getItem('vault-unlocked') === '1') {
-    unlockVault();
-  }
-</script>
-
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

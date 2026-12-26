@@ -17,9 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="Zion Streaming is a pro–Latter-day Saint media studio dedicated to bold truth, sacred history, prophecy, and the gathering of Israel. Podcasts, music, and live gatherings from Zion Media.">
-<link rel="stylesheet" href="/styles.css?v=1225c">
-<link rel="stylesheet" href="/updates.css?v=1225d">
-<link rel="stylesheet" href="/home.css?v=1225b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
+<link rel="stylesheet" href="/styles.css?v=c248f3ed">
+<link rel="stylesheet" href="/updates.css?v=0cb2a704">
+<link rel="stylesheet" href="/home.css?v=0227a823">
 <noscript><style>.zm-count{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
@@ -38,7 +41,10 @@
       <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
     </div>
     <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <img src="/images/zion-streaming-logo.png" alt="Zion Streaming">
+      <picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
+      </picture>
     </a>
     <div class="masthead__right">
       <nav class="nav" id="nav">
@@ -51,7 +57,7 @@
         <a href="https://liveinvirtue.com">LiV</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('open'); this.setAttribute('aria-expanded', document.getElementById('nav').classList.contains('open'));">Menu</button>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
@@ -62,7 +68,10 @@
      The countdown, the Rumble button and the link tiles are kept current by /updates.js,
      the same script the updates page uses. -->
 <section class="b-hero">
-  <img class="b-hero__art" src="/images/mission-hero-wide.jpg" srcset="/images/mission-hero-wide-960.jpg 960w, /images/mission-hero-wide.jpg 1672w" sizes="(min-width: 1000px) 100vw, 1140px" width="1672" height="941" decoding="async" fetchpriority="high" alt="" aria-hidden="true">
+  <picture>
+    <source type="image/webp" srcset="/images/mission-hero-wide-960.webp 960w, /images/mission-hero-wide.webp 1672w" sizes="(min-width: 1000px) 100vw, 1140px">
+    <img class="b-hero__art" src="/images/mission-hero-wide.jpg" srcset="/images/mission-hero-wide-960.jpg 960w, /images/mission-hero-wide.jpg 1672w" sizes="(min-width: 1000px) 100vw, 1140px" width="1672" height="941" decoding="async" fetchpriority="high" alt="" aria-hidden="true">
+  </picture>
   <div class="wrap b-hero__grid">
     <div class="b-hero__copy">
       <p class="hm-eyebrow">A media studio for the Restoration</p>
@@ -237,7 +246,7 @@
       <article class="b-partner">
         <div class="b-partner__head">
           <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/oraqel-code-logo.webp">
+            <source type="image/webp" srcset="/images/oraqel-code-logo-216.webp">
             <img src="/images/oraqel-code-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Oraqel Code logo: two interlocking gold squares forming an eight-pointed star.">
           </picture>
           <div>
@@ -257,7 +266,7 @@
       <article class="b-partner">
         <div class="b-partner__head">
           <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/seer-logo.webp">
+            <source type="image/webp" srcset="/images/seer-logo-216.webp">
             <img src="/images/seer-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="SEER logo: a gold six-pointed star enclosing an open eye, set in concentric circles.">
           </picture>
           <div>
@@ -280,7 +289,7 @@
       <article class="b-partner">
         <div class="b-partner__head">
           <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/liv-restoration-logo.webp">
+            <source type="image/webp" srcset="/images/liv-restoration-logo-216.webp">
             <img src="/images/liv-restoration-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="LiV Restoration logo: the letters L and V in a pink-to-violet gradient.">
           </picture>
           <div>
@@ -300,7 +309,7 @@
       <article class="b-partner">
         <div class="b-partner__head">
           <picture class="b-partner__logo b-partner__logo--astra">
-            <source type="image/webp" srcset="/images/astradust-peaceful-energy-836.webp">
+            <source type="image/webp" srcset="/images/astradust-peaceful-energy-384.webp">
             <img src="/images/astradust-peaceful-energy.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Astradust Daily-ish Peaceful Energy, Destiny Berry flavor: a caffeine-free drink mix pouch beside an iced glass.">
           </picture>
           <div>
@@ -373,7 +382,10 @@
 
     <div class="footer__top">
       <div class="footer__brand">
-        <div class="mark"><img src="/images/zion-streaming-logo.png" alt="Zion Streaming"></div>
+        <div class="mark"><picture>
+        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
+        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
+      </picture></div>
         <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
       </div>
 
@@ -429,9 +441,10 @@
   </div>
 </footer>
 
-<script src="/next-gathering.js" defer></script>
-<script src="/updates.js?v=1225c" defer></script>
-<script src="/channel-notice.js" defer></script>
+<script src="/site.js?v=6203402a" defer></script>
+<script src="/next-gathering.js?v=79081fc8" defer></script>
+<script src="/updates.js?v=b41ca876" defer></script>
+<script src="/channel-notice.js?v=b540767d" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
