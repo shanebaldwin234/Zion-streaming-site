@@ -21,6 +21,7 @@ Static HTML, CSS, and SVG. No frameworks, no build step. Hosted on Vercel, with 
 ├── privacy-policy.html         Privacy
 ├── terms-conditions.html       Terms
 ├── updates/index.html          Channel updates (see below)
+├── live/index.html, live.css   The live broadcast page
 ├── vault/index.html            The Vault
 ├── 404.html                    Not found
 ├── styles.css                  Shared look for every page: colors, header, footer, panels

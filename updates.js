@@ -108,6 +108,8 @@
     var started = left <= 0;
     // Words the team posted replace the built-in date and countdown, unless they name the same time.
     var custom = !!customNext && !(/dec(ember|\.)?\s*27/i.test(customNext) && /\b7(:00)?\s*p/i.test(customNext));
+    // The live page reads this to light its "On air" sign.
+    document.documentElement.setAttribute('data-broadcast', custom ? 'custom' : !started ? 'soon' : left > -LIVE_MS ? 'live' : 'over');
     set('next', customNext);
     show('next', custom);
     show('next-default', !custom);
