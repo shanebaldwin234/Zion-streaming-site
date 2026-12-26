@@ -1,5 +1,5 @@
-/* The entrance song on /updates/, "110%".
-   It tries to start by itself once per visit, softly: it fades in from silence to a low
+/* The entrance song on /updates/, "Strike the Match".
+   It tries to start by itself every time the page opens, softly: it fades in from silence to a low
    volume, and it never loops. Most phones and many browsers block sound until the visitor
    asks for it; then the button simply offers to play it.
    The visitor's volume and mute are remembered. A visitor who muted it is not played to again.
@@ -13,7 +13,6 @@
   var muteBtn = document.getElementById('zm-sound-mute');
   var vol = document.getElementById('zm-sound-vol');
   var label = document.getElementById('zm-sound-label');
-  var PLAYED = 'zm-song-played';
   var VOL = 'zm-song-vol';
   var MUTED = 'zm-song-muted';
   var SOFT = 0.35;      // the volume it settles at unless the visitor picks another
@@ -23,7 +22,6 @@
 
   function get(store, key) { try { return store.getItem(key); } catch (e) { return null; } }
   function set(store, key, value) { try { store.setItem(key, value); } catch (e) {} }
-  function played() { return get(sessionStorage, PLAYED) === '1'; }
 
   // iPhones and iPads ignore a page's volume: only the device's own buttons set it.
   var canVol = (function () {
@@ -62,8 +60,8 @@
     box.classList.toggle('is-playing', on);
     box.classList.toggle('is-muted', audio.muted);
     box.classList.toggle('is-sounding', on && !audio.muted);
-    playBtn.setAttribute('aria-label', on ? 'Pause the song 110%' : 'Play the song 110%');
-    label.textContent = on ? '110%' : 'Play 110%';
+    playBtn.setAttribute('aria-label', on ? 'Pause the song “Strike the Match”' : 'Play the song “Strike the Match”');
+    label.textContent = on ? '“Strike the Match”' : 'Play “Strike the Match”';
     muteBtn.setAttribute('aria-label', audio.muted ? 'Unmute the song' : 'Mute the song');
     muteBtn.hidden = !started;
     if (vol) vol.hidden = !started || !canVol;
@@ -87,7 +85,6 @@
   if (vol) vol.value = String(Math.round(target * 100));
   audio.addEventListener('playing', function () {
     if (!wanted && document.hidden) { stop(); return; }
-    set(sessionStorage, PLAYED, '1');
     if (fadeMs) { fadeIn(fadeMs); fadeMs = 0; }
     if (channel) channel.postMessage('playing');
   });
@@ -131,8 +128,16 @@
     if (tried || document.hidden) return; // opened in a background tab: wait until it is looked at
     tried = true;
     var saver = navigator.connection && navigator.connection.saveData;
-    if (!played() && !saver && !audio.muted && !otherPlaying()) start(4000);
+    if (!saver && !audio.muted && !otherPlaying()) start(4000);
   }
+
+  // Coming back with the Back button can restore the page without reloading it: that counts as opening it.
+  window.addEventListener('pageshow', function (e) {
+    if (!e.persisted) return;
+    tried = false;
+    audio.currentTime = 0;
+    enter();
+  });
 
   box.hidden = false;
   draw();
