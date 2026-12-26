@@ -144,7 +144,34 @@
 .zm-sound button:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 2px; }
 .zm-sound button:active { background: rgba(215, 181, 102, 0.28); }
 .zm-sound svg { flex: none; width: 20px; height: 20px; }
-.zm-sound .i-pause, .zm-sound .i-muted,
+.zm-sound [hidden] { display: none !important; }
+.zm-sound .i-pause, .zm-sound .i-muted, .zm-sound .i-on, .zm-sound .i-off,
 .zm-sound.is-playing .i-play, .zm-sound.is-muted .i-loud { display: none; }
 .zm-sound.is-playing .i-pause, .zm-sound.is-muted .i-muted { display: block; }
+.zm-sound__vol {
+  width: 132px;
+  height: 46px;
+  margin: 0 14px 0 6px;
+  padding: 0;
+  background: transparent;
+  accent-color: var(--blue-bright);
+  cursor: pointer;
+}
+.zm-sound__vol:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 2px; border-radius: 100px; }
 .zm-gold .footer { padding-bottom: 90px; }
+
+/* phones: one small round button, tap for sound on, tap for sound off */
+@media (max-width: 699px) {
+  .zm-sound {
+    right: calc(12px + env(safe-area-inset-right, 0px));
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    padding: 0;
+  }
+  .zm-sound #zm-sound-mute, .zm-sound .zm-sound__vol, .zm-sound #zm-sound-label,
+  .zm-sound .i-play, .zm-sound .i-pause { display: none !important; }
+  .zm-sound #zm-sound-play { width: 48px; min-width: 48px; height: 48px; padding: 0; }
+  .zm-sound svg { width: 24px; height: 24px; }
+  .zm-sound .i-off { display: block; }
+  .zm-sound.is-sounding .i-off { display: none; }
+  .zm-sound.is-sounding .i-on { display: block; }
+}
