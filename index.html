@@ -17,434 +17,293 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.zionstreaming.com/images/og-image.png">
 <meta name="description" content="Zion Streaming is a pro–Latter-day Saint media studio dedicated to bold truth, sacred history, prophecy, and the gathering of Israel. Podcasts, music, and live gatherings from Zion Media.">
+<meta name="theme-color" content="#0a0b0d">
+<!-- Light or dark, set before anything is drawn: the visitor's own choice, else their device's. -->
+<script>(function(d){var t;try{t=localStorage.getItem('zs-theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.setAttribute('data-theme',t)})(document.documentElement);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@600;800&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap">
-<link rel="stylesheet" href="/styles.css?v=c248f3ed">
-<link rel="stylesheet" href="/updates.css?v=0cb2a704">
-<link rel="stylesheet" href="/home.css?v=0227a823">
-<noscript><style>.zm-count{display:none !important}</style></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,400..500&amp;display=swap">
+<link rel="stylesheet" href="/home-gather.css?v=1225c">
+<noscript><style>.zh-cast__count,.zh-theme{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJF44BQBQJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JJF44BQBQJ');</script>
 </head>
-<body class="zm-gold hm">
+<body>
+<a class="zh-skip" href="#main">Skip to the page</a>
 
-<div class="grain" aria-hidden="true"></div>
+<!-- CHANNEL NOTICE. It carries the zm-notice class so /channel-notice.js does not add a second one.
+     When the channel is back: change this line. -->
+<div class="zm-notice zh-top" role="region" aria-label="Channel notice">
+  <div class="zh-wrap">
+    <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2"/><path d="M8 16a5.700 5.700 0 0 1 0-8M16 8a5.700 5.700 0 0 1 0 8M5 19a10 10 0 0 1 0-14M19 5a10 10 0 0 1 0 14"/></svg>Live &amp; on demand — independent Restoration media.</p>
+    <a href="/updates/">Channel update · Where to watch</a>
+  </div>
+</div>
 
-
-<!-- MASTHEAD -->
-<header class="masthead">
-  <div class="masthead__inner">
-    <div class="masthead__left">
-      <a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a>
-    </div>
-    <a href="/" class="masthead__logo" aria-label="Zion Streaming home">
-      <picture>
-        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
-        <img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming">
-      </picture>
-    </a>
-    <div class="masthead__right">
-      <nav class="nav" id="nav">
-        <a href="/updates/">Updates</a>
-        <a href="/about/">About</a>
-        <a href="/vault/">The Vault</a>
-        <a href="https://www.oraqelcode.com">Oraqel Code</a>
-        <a href="https://seerscriptures.com">SEER</a>
-        <a href="https://www.theziongathering.com">Gatherings</a>
-        <a href="https://liveinvirtue.com">LiV</a>
-        <a href="/contact/">Contact</a>
-      </nav>
-      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-    </div>
+<header class="masthead zh-head">
+  <div class="zh-wrap">
+    <a class="zh-logo" href="/" aria-label="Zion Streaming home"><img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming"></a>
+    <nav class="zh-nav" id="nav" aria-label="Main">
+      <a href="/shows/">Messages</a>
+      <a href="/vault/">The Vault</a>
+      <a href="https://www.theziongathering.com">Gatherings</a>
+      <a href="/about/">About</a>
+      <a href="/updates/">Updates</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <button class="zh-theme" type="button" role="switch" aria-checked="true" aria-label="Dark mode"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.400M5.600 18.400l1.400-1.400M17 7l1.400-1.400"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.500 14.500A8 8 0 0 1 9.500 4.500a8 8 0 1 0 10 10z"/></svg></span></button>
+    <button class="zh-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- HERO: the message beside the next broadcast.
-     The countdown, the Rumble button and the link tiles are kept current by /updates.js,
-     the same script the updates page uses. -->
-<section class="b-hero">
-  <picture>
-    <source type="image/webp" srcset="/images/mission-hero-wide-960.webp 960w, /images/mission-hero-wide.webp 1672w" sizes="(min-width: 1000px) 100vw, 1140px">
-    <img class="b-hero__art" src="/images/mission-hero-wide.jpg" srcset="/images/mission-hero-wide-960.jpg 960w, /images/mission-hero-wide.jpg 1672w" sizes="(min-width: 1000px) 100vw, 1140px" width="1672" height="941" decoding="async" fetchpriority="high" alt="" aria-hidden="true">
+<!-- NEXT BROADCAST: kept current by /updates.js. To take the strip off, delete this section. -->
+<section class="zh-cast" aria-label="Next broadcast">
+  <div class="zh-wrap">
+    <p class="zh-cast__what"><strong data-zm="next-label">Next broadcast</strong>
+      <span data-zm="next-default">Sunday, December 27, 7:00 PM Mountain</span><span data-zm="next" hidden></span></p>
+    <p class="zh-cast__count" data-zm="count" role="timer" aria-label="Time until the broadcast"><span><b data-zm="days">--</b> days</span> <span><b data-zm="hours">--</b> hours</span> <span><b data-zm="minutes">--</b> min</span></p>
+    <p class="zh-cast__go">
+      <a class="zh-cast__watch" data-zm="primary" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener"><span data-zm="primary-label">Watch on Rumble</span></a>
+      <a class="zh-cast__watch" data-zm="state" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener" hidden>Live now on Rumble</a>
+      <a data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a>
+    </p>
+  </div>
+</section>
+
+<section class="zh-hero">
+  <div class="zh-hero__copy">
+    <h1>Awaken <span><i>&amp;</i> Gather</span></h1>
+    <p class="zh-hero__theme">Be still. Move with purpose.</p>
+    <p class="zh-hero__what">A media studio for the Restoration.</p>
+  </div>
+  <picture class="zh-hero__art">
+    <source media="(max-width: 899px)" type="image/webp" srcset="/images/awaken-gather-hero-mobile.webp">
+    <img src="/images/awaken-gather-hero.webp" srcset="/images/awaken-gather-hero-960.webp 960w, /images/awaken-gather-hero.webp 1672w" sizes="60vw" width="1672" height="941" fetchpriority="high" alt="Families standing together on a rocky hilltop, watching the sun rise over a lake and snowy mountains.">
   </picture>
-  <div class="wrap b-hero__grid">
-    <div class="b-hero__copy">
-      <p class="hm-eyebrow">A media studio for the Restoration</p>
-      <h1 class="b-hero__title"><span>Awaken</span> <span class="hm-gold--shine">&amp; Gather</span></h1>
-      <p class="b-hero__lede">On December 24, YouTube removed the Zion Media channel. While we pursue a review of that decision, our work continues.</p>
-      <div class="b-hero__actions">
-        <a href="https://rumble.com/user/zionmedia" class="btn mission__btn" data-zm="primary" target="_blank" rel="noopener"><span data-zm="primary-label">Watch on Rumble</span> <span class="arrow"></span></a>
-        <a href="/updates/#signup" class="btn btn--ghost mission__btn">Get updates by email</a>
-      </div>
-    </div>
-
-    <div class="zm-broadcast b-live">
-      <div class="zm-broadcast__core">
-        <div class="b-live__bar">
-          <h2 class="zm-label" data-zm="next-label">Next broadcast</h2>
-          <p class="zm-broadcast__where" data-zm="live-line">Live on Rumble</p>
-        </div>
-        <div class="b-live__body">
-          <div data-zm="next-default">
-            <p class="zm-broadcast__date">Sunday, December 27</p>
-            <p class="zm-broadcast__time">7:00 PM Mountain</p>
-          </div>
-          <p class="zm-broadcast__custom" data-zm="next" hidden></p>
-          <div class="zm-count" data-zm="count" role="timer" aria-label="Time until the broadcast">
-            <div><span class="zm-count__n" data-zm="days">--</span><span class="zm-count__u">days</span></div>
-            <div><span class="zm-count__n" data-zm="hours">--</span><span class="zm-count__u">hours</span></div>
-            <div><span class="zm-count__n" data-zm="minutes">--</span><span class="zm-count__u">minutes</span></div>
-          </div>
-          <a class="btn zm-broadcast__state" data-zm="state" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener" hidden>Live now on Rumble</a>
-        </div>
-        <div class="b-live__foot">
-          <a class="zm-broadcast__cal" data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a>
-          <a class="hm-more" href="/updates/">All updates <span aria-hidden="true">&rarr;</span></a>
-        </div>
-      </div>
-    </div>
+  <div class="zh-hero__go">
+    <a class="zh-btn" href="/shows/">Explore messages</a>
+    <a class="zh-link" href="/vault/">Explore the Vault</a>
   </div>
 </section>
 
-<!-- WHERE TO FIND US -->
-<section class="b-rail" id="links">
-  <div class="wrap">
-    <div class="b-rail__head">
-      <h2 class="b-rail__title">Where to find us</h2>
-    </div>
-    <div class="hm-tree">
-      <div class="zm-tiles" data-zm="tiles">
-        <a class="zm-tile zm-tile--featured" href="https://rumble.com/user/zionmedia" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 4.5c0-1.2 1.3-1.9 2.3-1.3l11 7.5c.9.6.9 2 0 2.6l-11 7.5c-1 .7-2.3 0-2.3-1.2z"/><circle cx="11" cy="12" r="1.5"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">Rumble</span><span class="zm-tile__line">Live Sunday, December 27. Our video library is moving here.</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="zm-tile" href="https://x.com/zionstreaming" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">X</span><span class="zm-tile__line">Announcements and clips</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="zm-tile" href="https://www.instagram.com/zionstreaming/" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">Instagram</span><span class="zm-tile__line">Clips and photos</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="zm-tile" href="https://www.tiktok.com/@zionstreaming" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M14 3v12a4.5 4.5 0 1 1-4.5-4.5M14 3c.4 3 2.5 5 5.5 5.3"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">TikTok</span><span class="zm-tile__line">Short clips</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="zm-tile" href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M7 9.5c3.5-1 7-.6 10 1M7.5 13c2.8-.7 5.7-.4 8 .9M8 16.2c2.2-.5 4.3-.3 6.2.7"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">Spotify</span><span class="zm-tile__line">Listen to the podcast</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <a class="zm-tile" href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894" target="_blank" rel="noopener">
-          <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="10" r="2.5"/><path d="M11 15h2l-.5 6h-1zM7.5 15a6.5 6.5 0 1 1 9 0M6 18.5a10 10 0 1 1 12 0"/></svg></span>
-          <span class="zm-tile__text"><span class="zm-tile__name">Apple Podcasts</span><span class="zm-tile__line">Listen to the podcast</span></span>
-          <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-      <a class="zm-tile" href="/updates/#signup">
-        <span class="zm-tile__glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg></span>
-        <span class="zm-tile__text"><span class="zm-tile__name">Email updates</span><span class="zm-tile__line">We write when there is news</span></span>
-        <span class="zm-tile__arrow" aria-hidden="true">&rarr;</span>
+<!-- MESSAGES. The pictures are stand-ins cut from the hero art: replace /images/show-*.webp. -->
+<section class="zh-sec" id="shows">
+  <div class="zh-wrap">
+    <div class="zh-sec__head"><h2>Messages</h2><p>Test everything</p></div>
+    <div class="zh-shows">
+      <a class="zh-show" href="/shows/#watchmens-cry" style="--art:url('/images/show-watchmen.webp')">
+        <span class="zh-show__icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 60l4-34h12l4 34M20 26h24v-9H20zM18 17h28L32 7zM28 26v-9M36 26v-9M24.500 40h15M25 51l13-11M39 51L26 40"/></svg></span>
+        <span class="zh-show__when">Weekly</span>
+        <h3>The Watchmen’s Cry</h3>
+      </a>
+      <a class="zh-show" href="/shows/#isaiah-revealed" style="--art:url('/images/show-isaiah.webp')">
+        <span class="zh-show__icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M32 56V20M32 20c-5-5-13-6-22-5v36c9-1 17 0 22 5 5-5 13-6 22-5V15c-9-1-17 0-22 5zM17 25c3 0 6 .500 9 2M17 33c3 0 6 .500 9 2M47 25c-3 0-6 .500-9 2M47 33c-3 0-6 .500-9 2"/></svg></span>
+        <span class="zh-show__when">Ongoing</span>
+        <h3>Isaiah Revealed</h3>
+      </a>
+      <a class="zh-show" href="/shows/#unsealed" style="--art:url('/images/show-doctrine.webp')">
+        <span class="zh-show__icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 12h30a5 5 0 0 1 0 10h-4M18 12a5 5 0 0 0-5 5c0 3 2 5 5 5h26v26M18 22v25M14 47h30a5 5 0 0 1 0 10H14a5 5 0 0 1 0-10zM25 31h12M25 38h12"/></svg></span>
+        <span class="zh-show__when">Ongoing</span>
+        <h3>Doctrine Unsealed</h3>
+      </a>
+      <a class="zh-show" href="/shows/#documentaries" style="--art:url('/images/show-restoration.webp')">
+        <span class="zh-show__icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 56h40M16 56V28a16 16 0 0 1 32 0v28M24 56V29a8 8 0 0 1 16 0v27M16 34h8M40 34h8M16 45h8M40 45h8M32 12v9M21 17l5 7M43 17l-5 7"/></svg></span>
+        <span class="zh-show__when">Coming soon</span>
+        <h3>Restoration Decoded</h3>
       </a>
     </div>
   </div>
 </section>
 
-<!-- OUR MISSION: one sentence of Shane's statement, word for word. The full text is on /about/#mission -->
-<section class="b-sec b-mission" id="mission">
-  <div class="wrap">
-    <div class="b-mission__box">
-      <p class="hm-eyebrow">Our mission</p>
-      <p class="b-mission__text">Zion Media is dedicated to awakening the children of God, gathering the servants of Jesus Christ, uncovering hidden treasures of knowledge, and preparing a people for the establishment of Zion.</p>
-      <p class="b-mission__tag hm-gold">Awaken. Gather. Sanctify. Ascend.</p>
-      <a class="hm-more" href="/about/#mission">Read our mission <span aria-hidden="true">&rarr;</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- THE SHOWS -->
-<section class="b-sec" id="shows">
-  <div class="wrap">
-    <div class="b-sec__head">
-      <h2 class="zm-h2">The shows</h2>
-      <span class="b-sec__meta">Four lines of inquiry</span>
-    </div>
-    <div class="b-shows">
-      <a class="hm-show" href="/shows/#watchmens-cry">
-        <span class="hm-show__top"><span class="hm-show__num">i.</span><span class="hm-show__kind">Flagship</span><span class="hm-show__when">Weekly</span></span>
-        <h3 class="hm-show__title">The Watchmen's <em>Cry</em></h3>
-        <p class="hm-show__desc">A show about the last days. Prophecy, signs of the times, and the work of the watchmen on the wall.</p>
-        <span class="hm-show__go" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="hm-show" href="/shows/#isaiah-revealed">
-        <span class="hm-show__top"><span class="hm-show__num">ii.</span><span class="hm-show__kind">Scripture</span><span class="hm-show__when">Ongoing</span></span>
-        <h3 class="hm-show__title">Isaiah <em>Revealed</em></h3>
-        <p class="hm-show__desc">Verse-by-verse unsealings of Isaiah and the prophets — the work of decoding what was always there.</p>
-        <span class="hm-show__go" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="hm-show" href="/shows/#unsealed">
-        <span class="hm-show__top"><span class="hm-show__num">iii.</span><span class="hm-show__kind">Doctrine</span><span class="hm-show__when">Ongoing</span></span>
-        <h3 class="hm-show__title"><em>Unsealed</em></h3>
-        <p class="hm-show__desc">The doctrines that were hidden in plain sight. Three-tier Godhead, the Servant, and the architecture of the celestial path.</p>
-        <span class="hm-show__go" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="hm-show" href="/shows/#documentaries">
-        <span class="hm-show__top"><span class="hm-show__num">iv.</span><span class="hm-show__kind">New</span><span class="hm-show__when">Coming soon</span></span>
-        <h3 class="hm-show__title">Restoration <em>Decoded</em></h3>
-        <p class="hm-show__desc">Zion Streaming Documentaries — long-form, cinematic deep-dives. Modeled on the best of the form, built for the Restoration.</p>
-        <span class="hm-show__go" aria-hidden="true">&rarr;</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- UPCOMING GATHERING: /next-gathering.js swaps in the soonest gathering that has not ended.
+<!-- GATHERINGS: /next-gathering.js swaps in the soonest gathering that has not ended, with its picture.
      The words below are what shows if that request fails. -->
-<section class="b-sec" id="gathering">
-  <div class="wrap">
-    <div class="b-sec__head">
-      <h2 class="zm-h2">Upcoming gathering</h2>
-      <span class="b-sec__meta">In person</span>
+<section class="zh-sec" id="gathering">
+  <div class="zh-wrap">
+    <div class="zh-sec__head"><h2>Gatherings</h2></div>
+    <div class="zh-gather">
+      <img class="zh-gather__art" data-ng="art" src="https://www.theziongathering.com/images/sons-of-levi-bear-lake.webp" width="1440" height="960" loading="lazy" decoding="async" alt="">
+      <div class="zh-gather__copy">
+        <h3 data-ng="title">Sons of Levi.<br><em>Jan 14–17.</em></h3>
+        <a class="zh-btn" data-ng="link" href="https://www.theziongathering.com/g/sons-of-levi-january-2027">Reserve your place</a>
+      </div>
     </div>
-    <div class="b-panel b-gather">
+    <div class="zh-gather__more">
       <div>
-        <h3 class="b-gather__title" data-ng="title">Sons of Levi.<br><em>Oct 22–25.</em></h3>
-        <p class="b-gather__copy" data-ng="copy">A retreat for men seeking refining, sanctification, and priesthood power — three days of scripture, priesthood instruction, and brotherhood at The Monster Mansion on Bear Lake. Come on your own, with a friend or brother, or as a father and son.</p>
+        <p data-ng="copy">A retreat for men seeking refining, sanctification, and priesthood power: four winter days at The Monster Mansion on Bear Lake. Come on your own, or with family or friends.</p>
+        <p>Gatherings and registration are not affected. <a class="zh-link" href="https://www.theziongathering.com">Explore gatherings</a></p>
       </div>
-      <div class="b-gather__side">
-        <dl class="gathering__rows" data-ng="rows">
-          <div class="gathering__row"><dt>When</dt><dd>Thursday Oct 22 — Sunday Oct 25, 2026</dd></div>
-          <div class="gathering__row"><dt>Where</dt><dd>The Monster Mansion, Bear Lake, ID</dd></div>
-          <div class="gathering__row"><dt>Who</dt><dd>Men of every age · all inclusive</dd></div>
-          <div class="gathering__row"><dt>Price</dt><dd>$599 per person · spots are limited</dd></div>
-        </dl>
-        <a href="https://www.theziongathering.com/g/sons-of-levi-bear-lake-2026" class="btn" data-ng="link">Reserve your place <span class="arrow"></span></a>
-        <p class="b-gather__note">Gatherings and registration are not affected. <a href="https://www.theziongathering.com">See the gatherings</a></p>
-      </div>
+      <dl data-ng="rows">
+        <div class="gathering__row"><dt>When</dt><dd>Thursday Jan 14 — Sunday Jan 17, 2027</dd></div>
+        <div class="gathering__row"><dt>Where</dt><dd>The Monster Mansion, Bear Lake, Idaho</dd></div>
+        <div class="gathering__row"><dt>Price</dt><dd>$599 per person</dd></div>
+        <div class="gathering__row"><dt>Capacity</dt><dd>Limited — reservation required</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- SISTER WORKS (Oraqel Code, SEER, LiV Restoration, Astradust) -->
-<section class="b-sec" id="sister-works">
-  <div class="wrap">
-    <div class="b-sec__head">
-      <h2 class="zm-h2">Sister works</h2>
-      <span class="b-sec__meta">In partnership with</span>
-    </div>
-    <div class="b-partners">
+<section class="zh-sec" id="partners">
+  <div class="zh-wrap">
+    <div class="zh-sec__head"><h2>Partners in the Work</h2></div>
+    <div class="zh-partners">
+      <article class="zh-partner">
+        <a class="zh-partner__logo" href="https://www.oraqelcode.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/images/oraqel-code-logo.webp">
+            <img src="/images/oraqel-code-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Oraqel Code logo: two interlocking gold squares forming an eight-pointed star."></picture></a>
+        <h3>Oraqel Code</h3>
+        <p>Your birthdate is a code. Decode it.</p>
 
-      <article class="b-partner">
-        <div class="b-partner__head">
-          <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/oraqel-code-logo-216.webp">
-            <img src="/images/oraqel-code-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Oraqel Code logo: two interlocking gold squares forming an eight-pointed star.">
-          </picture>
-          <div>
-            <p class="b-partner__num">i.</p>
-            <h3 class="b-partner__name">Oraqel Code</h3>
-          </div>
-        </div>
-        <p class="b-partner__tag">Your birthdate is a code. Decode it.</p>
-        <p class="b-partner__desc">A sacred numerology and scripture-study tool. Decode your 4-number Oraqel Code through prophetic archetype, life-path, and shadow analysis — in spiritual or secular mode.</p>
-        <p class="b-partner__note">On the web.</p>
-        <div class="b-partner__actions">
-          <a href="https://www.oraqelapp.com" class="btn" target="_blank" rel="noopener">Get your Oraqel Code</a>
-          <a href="https://www.oraqelcode.com" class="hm-more" target="_blank" rel="noopener">oraqelcode.com&nbsp;<span aria-hidden="true">&rarr;</span></a>
-        </div>
+        <details>
+          <summary>About Oraqel Code</summary>
+          <p>A sacred numerology and scripture-study tool. Decode your 4-number Oraqel Code through prophetic archetype, life-path, and shadow analysis — in spiritual or secular mode.</p>
+          
+          <p>On the web.</p>
+          <p><a class="zh-link" href="https://www.oraqelcode.com" target="_blank" rel="noopener">oraqelcode.com&nbsp;<span aria-hidden="true">→</span></a></p>
+        </details>
+        <a class="zh-btn zh-btn--line" href="https://www.oraqelapp.com" target="_blank" rel="noopener">Get your Oraqel Code</a>
       </article>
+      <article class="zh-partner">
+        <a class="zh-partner__logo" href="https://seerscriptures.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/images/seer-logo.webp">
+            <img src="/images/seer-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="SEER logo: a gold six-pointed star enclosing an open eye, set in concentric circles."></picture></a>
+        <h3>SEER</h3>
+        <p>A scripture research engine for the restored gospel.</p>
 
-      <article class="b-partner">
-        <div class="b-partner__head">
-          <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/seer-logo-216.webp">
-            <img src="/images/seer-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="SEER logo: a gold six-pointed star enclosing an open eye, set in concentric circles.">
-          </picture>
-          <div>
-            <p class="b-partner__num">ii.</p>
-            <h3 class="b-partner__name">SEER</h3>
-          </div>
-        </div>
-        <p class="b-partner__tag">A scripture research engine for the restored gospel.</p>
-        <p class="b-partner__desc">Read the Bible, the Book of Mormon, the Doctrine and Covenants, and the extended Restoration canon (Enoch, the Dead Sea Scrolls, Nag Hammadi, and more) in one place. Ask ABEL, an AI study assistant with verified citations. Hebrew and Greek interlinear, audio narration, and offline reading.</p>
-        <p class="b-partner__note">On iPhone and the web.</p>
-        <div class="b-partner__actions">
-          <a href="https://apps.apple.com/us/app/seer-by-oraqel/id6762406884" class="btn" target="_blank" rel="noopener">
-            <svg viewBox="0 0 14 17" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.17 12.28c-.28.63-.41.91-.77 1.47-.5.76-1.2 1.71-2.07 1.72-.78.01-1-.51-2.07-.51-1.07 0-1.32.52-2.1.51-.87-.01-1.54-.87-2.04-1.63C2.53 11.5 2.3 8.5 3.4 6.93c.77-1.1 2-1.76 3.13-1.76 1.12 0 1.82.52 2.75.52.9 0 1.45-.52 2.74-.52 1 0 2.06.55 2.82 1.49-2.48 1.36-2.08 4.9.33 5.62ZM9.54.5c.48.62.84 1.48.69 2.35-.78.05-1.69-.43-2.21-1.06-.47-.56-.87-1.43-.73-2.28.84-.05 1.73.44 2.25 1Z"/></svg>
-            Download on the App Store
-          </a>
-          <a href="https://seerscriptures.com" class="hm-more" target="_blank" rel="noopener">seerscriptures.com&nbsp;<span aria-hidden="true">&rarr;</span></a>
-        </div>
+        <details>
+          <summary>About SEER</summary>
+          <p>Read the Bible, the Book of Mormon, the Doctrine and Covenants, and the extended Restoration canon (Enoch, the Dead Sea Scrolls, Nag Hammadi, and more) in one place. Ask ABEL, an AI study assistant with verified citations. Hebrew and Greek interlinear, audio narration, and offline reading.</p>
+          
+          <p>On iPhone and the web.</p>
+          <p><a class="zh-link" href="https://seerscriptures.com" target="_blank" rel="noopener">seerscriptures.com&nbsp;<span aria-hidden="true">→</span></a></p>
+        </details>
+        <a class="zh-btn zh-btn--line" href="https://apps.apple.com/us/app/seer-by-oraqel/id6762406884" target="_blank" rel="noopener">Download on the App Store</a>
       </article>
+      <article class="zh-partner">
+        <a class="zh-partner__logo" href="https://liveinvirtue.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/images/liv-restoration-logo.webp">
+            <img src="/images/liv-restoration-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="LiV Restoration logo: the letters L and V in a pink-to-violet gradient."></picture></a>
+        <h3>LiV Restoration</h3>
+        <p>Restoration coaching for those ready to return to wholeness.</p>
 
-      <article class="b-partner">
-        <div class="b-partner__head">
-          <picture class="b-partner__logo">
-            <source type="image/webp" srcset="/images/liv-restoration-logo-216.webp">
-            <img src="/images/liv-restoration-logo.jpg" width="720" height="720" loading="lazy" decoding="async" alt="LiV Restoration logo: the letters L and V in a pink-to-violet gradient.">
-          </picture>
-          <div>
-            <p class="b-partner__num">iii.</p>
-            <h3 class="b-partner__name">LiV Restoration</h3>
-          </div>
-        </div>
-        <p class="b-partner__tag">Restoration coaching for those ready to return to wholeness.</p>
-        <p class="b-partner__desc">A spiritually-grounded coaching organization for SRA survivors, addiction recovery, and the long work of restoration.</p>
-        <p class="b-partner__note">Live trainings and one-to-one coaching.</p>
-        <div class="b-partner__actions">
-          <a href="https://liveinvirtue.com/pages/enroll-today" class="btn" target="_blank" rel="noopener">Enroll now</a>
-          <a href="https://liveinvirtue.com" class="hm-more" target="_blank" rel="noopener">liveinvirtue.com&nbsp;<span aria-hidden="true">&rarr;</span></a>
-        </div>
+        <details>
+          <summary>About LiV Restoration</summary>
+          <p>A spiritually-grounded coaching organization for SRA survivors, addiction recovery, and the long work of restoration.</p>
+          
+          <p>Live trainings and one-to-one coaching.</p>
+          <p><a class="zh-link" href="https://liveinvirtue.com" target="_blank" rel="noopener">liveinvirtue.com&nbsp;<span aria-hidden="true">→</span></a></p>
+        </details>
+        <a class="zh-btn zh-btn--line" href="https://liveinvirtue.com/pages/enroll-today" target="_blank" rel="noopener">Enroll now</a>
       </article>
-
-      <article class="b-partner">
-        <div class="b-partner__head">
-          <picture class="b-partner__logo b-partner__logo--astra">
-            <source type="image/webp" srcset="/images/astradust-peaceful-energy-384.webp">
-            <img src="/images/astradust-peaceful-energy.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Astradust Daily-ish Peaceful Energy, Destiny Berry flavor: a caffeine-free drink mix pouch beside an iced glass.">
-          </picture>
-          <div>
-            <p class="b-partner__num">iv.</p>
-            <h3 class="b-partner__name">Astradust</h3>
-          </div>
-        </div>
-        <p class="b-partner__tag">Peaceful energy, no crash.</p>
-        <p class="b-partner__desc">A caffeine-free daily energy drink mix. Clean, steady energy and focus without the jitters or the afternoon crash. Zero sugar, zero artificial colors.</p>
-        <p class="b-partner__code">Use code <strong>LUCKY777</strong> for 25% off subscription pricing, just $33.33.</p>
-        <p class="b-partner__note">Affiliate partner. Every order through our link supports Zion Streaming.</p>
-        <div class="b-partner__actions">
-          <a href="https://www.astradust.com/?ref=JORDANBALES" class="btn" target="_blank" rel="sponsored noopener">Shop Astradust</a>
-          <a href="https://www.astradust.com/?ref=JORDANBALES" class="hm-more" target="_blank" rel="sponsored noopener">astradust.com&nbsp;<span aria-hidden="true">&rarr;</span></a>
-        </div>
+      <article class="zh-partner">
+        <a class="zh-partner__logo zh-partner__logo--photo" href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/images/astradust-peaceful-energy-836.webp">
+            <img src="/images/astradust-peaceful-energy.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Astradust Daily-ish Peaceful Energy, Destiny Berry flavor: a caffeine-free drink mix pouch beside an iced glass."></picture></a>
+        <h3>Astradust</h3>
+        <p>Peaceful energy, no crash.</p>
+        <p class="zh-partner__note">Affiliate partner. Every order through our link supports Zion Streaming.</p>
+        <details>
+          <summary>About Astradust</summary>
+          <p>A caffeine-free daily energy drink mix. Clean, steady energy and focus without the jitters or the afternoon crash. Zero sugar, zero artificial colors.</p>
+          <p>Use code <strong>LUCKY777</strong> for 25% off subscription pricing, just $33.33.</p>
+          
+          <p><a class="zh-link" href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener">astradust.com&nbsp;<span aria-hidden="true">→</span></a></p>
+        </details>
+        <a class="zh-btn zh-btn--line" href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener">Shop Astradust</a>
       </article>
-
     </div>
   </div>
 </section>
 
-<!-- ZION MUSIC -->
-<section class="b-sec" id="music">
-  <div class="wrap">
-    <div class="b-panel b-music">
-      <div>
-        <p class="hm-eyebrow">Music</p>
-        <h2 class="zm-h2">Zion <span class="hm-gold">Music</span></h2>
-        <p class="b-music__body">Original music made for the Restoration. Devotional, prophetic, written from heaven downward. Listen and explore in the Oraqel App — the home of Zion Music.</p>
-        <a href="https://www.oraqelapp.com/zion-music?beta=zion-music" class="btn btn--ghost">Open in Oraqel App <span class="arrow"></span></a>
-      </div>
-      <ul class="b-links">
-        <li><a href="https://open.spotify.com/artist/1eCx4Xf4Cppxl6OvbZQ4uO">Spotify <span aria-hidden="true">&rarr;</span></a></li>
-        <li><a href="https://music.apple.com/us/artist/zion-bros/1807311167">Apple Music <span aria-hidden="true">&rarr;</span></a></li>
-        <li><a href="https://www.youtube.com/@zionmediamusic">YouTube <span aria-hidden="true">&rarr;</span></a></li>
-      </ul>
+<section class="zh-sec zh-about" id="about">
+  <div class="zh-wrap">
+    <div>
+      <h2>About Zion Streaming</h2>
+      <p class="zh-about__line">Exploring spirit. Defending truth. Amplifying light.</p>
+      <p class="zh-about__mission">Zion Media is dedicated to awakening the children of God, gathering the servants of Jesus Christ, uncovering hidden treasures of knowledge, and preparing a people for the establishment of Zion.</p>
+      <p class="zh-about__tag">Awaken. Gather. Sanctify. Ascend.</p>
+      <p><a class="zh-link" href="/about/#mission">Read our mission</a></p>
     </div>
-  </div>
-</section>
-
-<!-- OUR WORK, beside the email sign-up call -->
-<section class="b-sec" id="our-work">
-  <div class="wrap b-desk">
-    <div class="b-panel b-prose">
-      <p class="hm-eyebrow">Our work</p>
-      <h2 class="zm-h2">Defending <span class="hm-gold">truth</span></h2>
-      <p class="hm-sub">Bold truth, sacred history, prophecy, and the gathering of Israel — for those with ears to hear.</p>
+    <div>
       <p>Zion Streaming is the publishing home of Zion Media — a pro–Latter-day Saint studio building media for a moment most of the world is sleeping through. We explore <strong>spirit</strong>, defend <strong>truth</strong>, and amplify <strong>light</strong> through podcasts, music, documentaries, and live gatherings.</p>
       <p>We are not afraid of hard questions. Prophecy. Restoration theology. The pattern of the Servant. The gathering of Israel one by one. The work of the last days. We hold these things up to scripture and to history, and we trust readers and listeners to do the same.</p>
       <p>If you have ears to hear — welcome.</p>
-      <p class="b-sig">Shane Baldwin, Latter-Day Chad, David Douglas</p>
-      <a class="hm-more" href="/about/">About Zion Media <span aria-hidden="true">&rarr;</span></a>
-      <p class="b-made">Pro–Latter-day Saint · Made in Utah</p>
+      <p><strong>Shane Baldwin, Latter-Day Chad, David Douglas</strong></p>
+      <p>Pro–Latter-day Saint · Made in Utah</p>
+      <p><a class="zh-link" href="/about/">About Zion Media</a></p>
     </div>
-    <div class="b-desk__side">
-      <div class="b-panel b-panel--cta">
-        <h2 class="zm-h2">Stay connected</h2>
-        <p class="hm-sub">Leave your email and we will write when there is news, wherever we are streaming.</p>
-        <a href="/updates/#signup" class="btn mission__btn">Get updates by email <span class="arrow"></span></a>
-      </div>
+  </div>
+</section>
+
+<section class="zh-sec zh-duo" aria-label="Music and email updates">
+  <div class="zh-wrap">
+    <div id="music">
+      <h2>Zion Music</h2>
+      <p>Original music made for the Restoration. Devotional, prophetic, written from heaven downward. Listen and explore in the Oraqel App — the home of Zion Music.</p>
+      <a class="zh-btn zh-btn--line" href="https://www.oraqelapp.com/zion-music?beta=zion-music">Open in Oraqel App</a>
+      <p class="zh-duo__links"><a class="zh-link" href="https://open.spotify.com/artist/1eCx4Xf4Cppxl6OvbZQ4uO">Spotify</a> <a class="zh-link" href="https://music.apple.com/us/artist/zion-bros/1807311167">Apple Music</a> <a class="zh-link" href="https://www.youtube.com/@zionmediamusic">YouTube</a></p>
+    </div>
+    <div>
+      <h2>Stay connected</h2>
+      <p>Leave your email and we will write when there is news, wherever we are streaming.</p>
+      <a class="zh-btn zh-btn--line" href="/updates/#signup">Get updates by email</a>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer__inner">
-
-    <div class="footer__top">
-      <div class="footer__brand">
-        <div class="mark"><picture>
-        <source type="image/webp" srcset="/images/zion-streaming-logo.webp">
-        <img src="/images/zion-streaming-logo.png" width="1068" height="500" loading="lazy" decoding="async" alt="Zion Streaming">
-      </picture></div>
-        <p>Exploring spirit. Defending truth. Amplifying light. Made for the gathering.</p>
+<footer class="zh-foot">
+  <div class="zh-wrap">
+    <div class="zh-foot__brand">
+      <a class="zh-logo" href="/" aria-label="Zion Streaming home"><img src="/images/zion-streaming-logo.png" width="1068" height="500" alt="Zion Streaming"></a>
+      <div class="zh-foot__social">
+        <a href="https://rumble.com/user/zionmedia" aria-label="Rumble" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4.5c0-1.2 1.3-1.9 2.3-1.3l11 7.5c.9.6.9 2 0 2.6l-11 7.5c-1 .7-2.3 0-2.3-1.2z"/><circle cx="11" cy="12" r="1.5"/></svg></a>
+        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a>
+        <a href="https://x.com/zionstreaming" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v12a4.5 4.5 0 1 1-4.5-4.5M14 3c.4 3 2.5 5 5.5 5.3"/></svg></a>
       </div>
-
-      <div class="footer__col">
-        <h6>Explore</h6>
-        <ul>
-          <li><a href="/about/">About</a></li>
-          <li><a href="/vault/">The Vault</a></li>
-          <li><a href="/shows/">Shows</a></li>
-          <li><a href="https://www.theziongathering.com">Gatherings</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/contact/">Contact</a></li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h6>Watch &amp; listen</h6>
-        <ul>
-          <li><a href="/updates/">Updates</a></li>
-          <li><a href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894">Apple Podcasts</a></li>
-          <li><a href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j">Spotify</a></li>
-          <li><a href="https://discord.com/invite/e9yVQjNVRW">Discord</a></li>
-          <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h6>Sister works</h6>
-        <ul>
-          <li><a href="https://www.oraqelcode.com">Oraqel Code</a></li>
-          <li><a href="https://seerscriptures.com">SEER</a></li>
-          <li><a href="https://liveinvirtue.com">LiV Restoration</a></li>
-          <li><a href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener">Astradust</a></li>
-          <li><a href="https://www.theziongathering.com">The Zion Gathering</a></li>
-        </ul>
-      </div>
+      <p><a href="mailto:Info@zionstreaming.com">Info@zionstreaming.com</a></p>
     </div>
-
-    <div class="footer__bottom">
-      <div>© 2026 Zion Streaming · All rights reserved</div>
-      <div class="footer__social">
-        <a href="/updates/" aria-label="Updates">Updates</a>
-        <a href="https://www.instagram.com/zionstreaming/" aria-label="Instagram">Instagram</a>
-        <a href="https://x.com/zionstreaming" aria-label="X / Twitter">X</a>
-        <a href="https://www.tiktok.com/@zionstreaming" aria-label="TikTok">TikTok</a>
-        <a href="https://discord.com/invite/e9yVQjNVRW" aria-label="Discord">Discord</a>
-      </div>
-      <div>
-        <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a>
-      </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="/shows/">Shows</a></li>
+        <li><a href="/vault/">The Vault</a></li>
+        <li><a href="https://www.theziongathering.com">Gatherings</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
     </div>
-
+    <div>
+      <h3>Watch &amp; listen</h3>
+      <ul>
+        <li><a href="/updates/">Updates</a></li>
+        <li><a href="https://rumble.com/user/zionmedia">Rumble</a></li>
+        <li><a href="https://podcasts.apple.com/us/podcast/zion-media/id1817265894">Apple Podcasts</a></li>
+        <li><a href="https://open.spotify.com/show/1yGg83HdSmHNABPeVVvT4j">Spotify</a></li>
+        <li><a href="https://discord.com/invite/e9yVQjNVRW">Discord</a></li>
+        <li><a href="https://zionstreaming.printify.me/">Merch</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Partners in the Work</h3>
+      <ul>
+        <li><a href="https://www.oraqelcode.com">Oraqel Code</a></li>
+        <li><a href="https://seerscriptures.com">SEER</a></li>
+        <li><a href="https://liveinvirtue.com">LiV Restoration</a></li>
+        <li><a href="https://www.astradust.com/?ref=JORDANBALES" target="_blank" rel="sponsored noopener">Astradust</a></li>
+        <li><a href="https://www.theziongathering.com">The Zion Gathering</a></li>
+      </ul>
+    </div>
+    <p class="zh-foot__legal"><span>© 2026 Zion Streaming · All rights reserved</span> <span><a href="/privacy-policy.html">Privacy</a> · <a href="/terms-conditions.html">Terms</a></span></p>
   </div>
 </footer>
 
-<script src="/site.js?v=6203402a" defer></script>
-<script src="/next-gathering.js?v=79081fc8" defer></script>
-<script src="/updates.js?v=9db2172e" defer></script>
-<script src="/channel-notice.js?v=b540767d" defer></script>
+<script src="/home-gather.js?v=1225a" defer></script>
+<script src="/next-gathering.js?v=1225a" defer></script>
+<script src="/updates.js?v=1225e" defer></script>
+<script src="/channel-notice.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e25a62685a2d41d59a6eaa9bd5d3b709"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
