@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="/styles.css?v=ebc9a242">
 <link rel="stylesheet" href="/updates.css?v=0cb2a704">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;display=swap">
-<link rel="stylesheet" href="/live.css?v=9772b5d0">
+<link rel="stylesheet" href="/live.css?v=105309ec">
 <noscript><style>.zm-count{display:none !important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <!-- Google Analytics 4: Zion Media property, stream "All Zion Media sites" -->
@@ -100,6 +100,12 @@
           <p class="marquee__foot"><span data-zm="live-line">Live here and on Rumble</span><a class="zm-broadcast__cal" data-zm="ics" href="/updates/sunday-broadcast.ics">Add to calendar</a></p>
         </div>
 
+        <!-- SUPER CHAT, phones and tablets: shown above the player, because the player is tall there. -->
+        <div class="live__super live__super--top">
+          <a class="btn mission__btn" href="https://buy.stripe.com/7sYeVcfRt30t1ko16B5os00" target="_blank" rel="noopener">Super Chat <span class="arrow"></span></a>
+          <p class="live__super-line">Send a paid message for the host to read on air, from $5.</p>
+        </div>
+
         <div class="screen">
           <div class="live__frame">
             <iframe src="https://player.onestream.live/embed?token=a9eb7cc440bad4ec48a0c548c9a1bca2ca17f63f726b40b50134e4942a27a8aa&amp;type=sp" title="Zion Media live player" allow="autoplay; fullscreen" allowfullscreen></iframe>
@@ -109,8 +115,9 @@
       </div>
     </div>
 
-    <!-- SUPER CHAT: a Stripe payment page for Zion Streaming LLC. To take it off, delete this block. -->
-    <div class="live__super">
+    <!-- SUPER CHAT, wide screens: a Stripe payment page for Zion Streaming LLC.
+         To take Super Chat off the page, delete this block and the one above the player. -->
+    <div class="live__super live__super--under">
       <a class="btn mission__btn" href="https://buy.stripe.com/7sYeVcfRt30t1ko16B5os00" target="_blank" rel="noopener">Super Chat <span class="arrow"></span></a>
       <p class="live__super-line">Send a paid message for the host to read on air, from $5.</p>
     </div>
