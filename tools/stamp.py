@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Give every stylesheet and script link a version made from the file's own contents.
 
-Browsers keep a versioned .css or .js file for a year (see vercel.json), so the version
-must change whenever the file does. Run this after editing any of them:
+Browsers check every .css and .js file with the server on each visit, so nothing depends on
+these versions for visitors to get a change. To refresh them after an edit:
 
     python tools/stamp.py           rewrite the links in every page
     python tools/stamp.py --check   change nothing; fail if a link is out of date

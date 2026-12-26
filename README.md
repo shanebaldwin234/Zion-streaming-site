@@ -29,7 +29,7 @@ Static HTML, CSS, and SVG. No frameworks, no build step. Hosted on Vercel, with 
 ├── updates.css, updates-hero.css   Updates page only
 ├── site.js                     The menu button on phones
 ├── vercel.json                 /333 forwarding, caching and security headers
-├── tools/stamp.py              Gives each .css and .js link a version (not deployed)
+├── tools/stamp.py              Version numbers and security-policy check (not deployed)
 └── images/                     Logos and pictures
 ```
 
@@ -37,8 +37,8 @@ Static HTML, CSS, and SVG. No frameworks, no build step. Hosted on Vercel, with 
 
 Any text edit can be done directly on GitHub by clicking the pencil icon on the file. Vercel auto-deploys within 60 seconds of every commit.
 
-- **After changing any .css or .js file, run `python tools/stamp.py` and commit the pages it updates.** Browsers keep these files for a year, so without a new version returning visitors see the old one.
-- Pictures and audio are kept for 30 days. To replace one, give the new file a new name.
+- A changed .css or .js file needs nothing extra: browsers check for a newer copy on every visit. `python tools/stamp.py` refreshes the `?v=` numbers on the links, but it is not required.
+- A replaced picture or audio file can keep its name. Returning visitors get the new one after about an hour, sometimes one visit later.
 - The header and footer are the same HTML on every page except the home page, which has its own. Change one, change them all.
 - The security policy in `vercel.json` is report-only: it blocks nothing. A new outside script, font, frame, picture or data address belongs in it, and `python tools/stamp.py --check` names any inline code it does not list yet.
 
